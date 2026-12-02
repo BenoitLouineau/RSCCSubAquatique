@@ -28,7 +28,7 @@
   {
     "id": "benoit-p",
     "nom": "Benoit P",
-    "nb_seances_animees": 8,
+    "nb_seances_animees": 9,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -37,7 +37,8 @@
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "nb_eleves_suivis": 10,
     "eleves_suivis": [
@@ -52,8 +53,8 @@
       "Nabiyu",
       "Patricia"
     ],
-    "nb_comptes_rendus": 109,
-    "nb_evaluations_notees": 109
+    "nb_comptes_rendus": 124,
+    "nb_evaluations_notees": 124
   },
   {
     "id": "carine",
@@ -161,58 +162,66 @@
   {
     "id": "nicos",
     "nom": "Nicos",
-    "nb_seances_animees": 6,
+    "nb_seances_animees": 7,
     "dates_seances": [
       "2026-10-06",
       "2026-10-13",
       "2026-10-27",
       "2026-11-03",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
-    "nb_eleves_suivis": 7,
+    "nb_eleves_suivis": 11,
     "eleves_suivis": [
       "Abderrahmane",
       "Amir",
       "Aubrée",
+      "Camille",
+      "Catherine",
       "Guillaume",
+      "Hanane",
+      "Kevin F",
       "Kévin D",
       "Nabiyu",
       "Patricia"
     ],
-    "nb_comptes_rendus": 81,
-    "nb_evaluations_notees": 81
+    "nb_comptes_rendus": 119,
+    "nb_evaluations_notees": 119
   },
   {
     "id": "virginie",
     "nom": "Virginie",
-    "nb_seances_animees": 3,
+    "nb_seances_animees": 4,
     "dates_seances": [
       "2026-11-03",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
-    "nb_eleves_suivis": 4,
+    "nb_eleves_suivis": 5,
     "eleves_suivis": [
       "Amir",
       "Catherine",
       "Guillaume",
-      "Mohamed"
+      "Mohamed",
+      "Patricia"
     ],
-    "nb_comptes_rendus": 69,
-    "nb_evaluations_notees": 69
+    "nb_comptes_rendus": 88,
+    "nb_evaluations_notees": 88
   },
   {
     "id": "veronique",
     "nom": "Véronique",
-    "nb_seances_animees": 6,
+    "nb_seances_animees": 7,
     "dates_seances": [
       "2026-10-13",
       "2026-10-27",
       "2026-11-03",
       "2026-11-10",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-01"
     ],
     "nb_eleves_suivis": 6,
     "eleves_suivis": [
@@ -223,7 +232,7 @@
       "Kevin F",
       "Nabiyu"
     ],
-    "nb_comptes_rendus": 46,
-    "nb_evaluations_notees": 46
+    "nb_comptes_rendus": 67,
+    "nb_evaluations_notees": 67
   }
 ]
