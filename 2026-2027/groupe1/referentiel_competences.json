@@ -403,10 +403,10 @@
     "id": "exam-pmt-100m",
     "nom": "Exam PMT 100m",
     "actif": false,
-    "notable": false,
+    "notable": true,
     "compte_dans_moyenne": false,
     "compte_dans_stats": true,
-    "frioul": false,
+    "frioul": true,
     "groupe": null
   },
   {
