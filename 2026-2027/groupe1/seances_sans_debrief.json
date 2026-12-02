@@ -138,5 +138,15 @@
     "horodatage": "2026-11-19T20:12:45",
     "nb_declarations": 1,
     "a_des_cr": false
+  },
+  {
+    "id": "2026-12-01_benoit-l",
+    "date_seance": "2026-12-01",
+    "moniteur": "Benoit L",
+    "mention": "DP",
+    "role_dp": true,
+    "horodatage": "2026-12-02T00:56:43",
+    "nb_declarations": 1,
+    "a_des_cr": false
   }
 ]
