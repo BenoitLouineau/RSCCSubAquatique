@@ -911,6 +911,10 @@ table.cr-table tbody tr { border-top: 1px solid var(--border); }
 .st-frioul-bar > span { display: block; height: 100%; background: var(--fr-c); }
 .st-frioul:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; border-radius: 4px; }
 .st-colfilters { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
+.st-row-pdf { font: inherit; font-size: 12px; line-height: 1; padding: 3px 6px; margin-top: 4px; border-radius: 6px; border: 1px solid var(--border); background: transparent; cursor: pointer; }
+.st-row-pdf:hover { border-color: var(--accent2); }
+.st-row-pdf:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
+.st-col-chip.st-pdf { border-color: var(--accent2); }
 .st-bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
 .st-colsep { width: 1px; align-self: stretch; background: var(--border); margin: 0 4px; }
 .st-col-chip { font: inherit; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--text); cursor: pointer; }
@@ -3586,7 +3590,7 @@ html.side-large { --side-w: 200px; }
       'rscc_v2_bg_dark', 'rscc_v2_bg_light', 'rscc_v2_text_dark', 'rscc_v2_text_light',
       'rscc_v2_notif_breakpoint', 'rscc_v2_synth_sort', 'rscc_v2_synth_sort_memo',
       'rscc_v2_synth_sans_seance_fin', 'rscc_v2_moniteur_seances_range', 'rscc_v2_moniteur_seances_ateliers',
-      'rscc_v2_moniteur_seances_cr', 'rscc_v2_moniteur_seances_compact', 'rscc_v2_palmares_export', 'rscc_v2_frioul_couleurs', 'rscc_v2_frioul_pdf', 'rscc_v2_sidebar_large',
+      'rscc_v2_moniteur_seances_cr', 'rscc_v2_moniteur_seances_compact', 'rscc_v2_palmares_export', 'rscc_v2_frioul_couleurs', 'rscc_v2_frioul_pdf', 'rscc_v2_sidebar_large', 'rscc_v2_synthese_pdf',
     ];
     ALL_SETTINGS_LS_KEYS.forEach(function(key) { try { localStorage.removeItem(key); } catch (e) {} });
     window.location.reload();
@@ -4378,6 +4382,7 @@ html.side-large { --side-w: 200px; }
       '<div class="st-name">' +
         '<a href="#Student/' + encodeURIComponent(e.id) + '" class="st-name-link">' + eleveNomCaci(e.nom, nomAffiche) + '</a>' +
         '<span class="st-sub">' + (e.nb_seances || 0) + ' séance(s)</span>' +
+        '<button type="button" class="st-row-pdf" data-st-pdf="' + escapeHtml(e.nom) + '" title="PDF de cet élève (vue dates ou radar)" aria-label="PDF de ' + escapeHtml(nomAffiche || e.nom) + '">📄</button>' +
         (function() {
           const f = computeFrioul(e);
           if (!f) return '';
@@ -4481,6 +4486,238 @@ html.side-large { --side-w: 200px; }
     if (radar) drawStudentRadar(row);
   }
 
+  // =====================================================================
+  // EXPORT PDF DE LA SYNTHÈSE ÉLÈVES — style du carnet de progression
+  //   Vue « dates » : par élève, tableau compétences (par groupe d'ateliers) × séances, page paysage
+  //   Vue « radar » : par élève, radar + tableau des valeurs, 2 élèves par page
+  // Bouton global (élèves affichés / sélection) et bouton 📄 dans chaque bande.
+  // =====================================================================
+  const LS_SYNTH_PDF = 'rscc_v2_synthese_pdf';
+  const PRINT_NOTE_HEX = { 1: '#dc2626', 2: '#f59e0b', 3: '#0ea5e9', 4: '#16a34a' };
+  const PRINT_NOTE_LIB = { 1: 'Non acquis', 2: 'En cours', 3: 'Acquis', 4: 'Maîtrisé' };
+
+  /** Radar en image (PNG) pour l'impression : couleurs claires fixes, sans animation. */
+  function studentRadarImage(e, axes) {
+    if (typeof Chart === 'undefined') return '';
+    const anciennesCols = studentRadarColonnes;
+    studentRadarColonnes = ordonnerColonnesParGroupe(getStudentColonnes());
+    const pts = studentRadarData(e, axes);
+    studentRadarColonnes = anciennesCols;
+    const cv = document.createElement('canvas');
+    cv.width = 1300; cv.height = 900;
+    cv.style.cssText = 'position:fixed;left:-99999px;top:0;width:650px;height:450px';
+    document.body.appendChild(cv);
+    const seuil = getSeuilCompetenceAcquise();
+    const ch = new Chart(cv, {
+      type: 'radar',
+      // Libellés longs coupés sur 2 lignes (sinon Chart.js les rogne au bord de l'image)
+      data: { labels: pts.map(function(p) {
+        const l = p.label;
+        if (l.length <= 16) return l;
+        const mots = l.split(' '); let a = '', i = 0;
+        while (i < mots.length && (a + ' ' + mots[i]).trim().length <= Math.ceil(l.length / 2)) { a = (a + ' ' + mots[i]).trim(); i++; }
+        if (!a) { a = mots[0]; i = 1; }
+        const b = mots.slice(i).join(' ');
+        return b ? [a, b.length > 22 ? b.slice(0, 21) + '…' : b] : a;
+      }), datasets: [
+        { data: pts.map(p => p.value), fill: true, borderColor: '#0e7490', backgroundColor: 'rgba(14,116,144,.18)', borderWidth: 2.5,
+          pointRadius: 4, pointBackgroundColor: pts.map(p => PRINT_NOTE_HEX[Math.round(p.value)] || '#94a3b8'), pointBorderColor: '#fff' },
+        { data: pts.map(() => seuil), fill: false, borderColor: '#64748b', borderDash: [6, 5], borderWidth: 1.5, pointRadius: 0 } ] },
+      options: { responsive: false, animation: false, devicePixelRatio: 2, layout: { padding: { left: 6, right: 6, top: 4, bottom: 4 } },
+        plugins: { legend: { display: false }, tooltip: { enabled: false } },
+        scales: { r: { min: 0, max: 4, ticks: { stepSize: 1, backdropColor: 'transparent', color: '#64748b', font: { size: 10 } },
+          grid: { color: '#e2e8f0' }, angleLines: { color: '#e2e8f0' },
+          pointLabels: { color: '#0f172a', font: { size: axes === 'comp' ? 9.5 : 11.5, weight: '600' } } } } },
+    });
+    ch.resize(650, 450);
+    const url = cv.toDataURL('image/png');
+    ch.destroy(); cv.remove();
+    return { url: url, pts: pts };
+  }
+
+  function buildSynthesePdfHtml(opts) {
+    const esc = escapeHtml;
+    const names = buildDisplayNames(STATE.eleves || []);
+    const eleves = (STATE.eleves || []).filter(e => opts.eleves.indexOf(e.nom) !== -1);
+    const cols = ordonnerColonnesParGroupe(getStudentColonnes());
+    const blocs = blocsGroupes(cols);
+    const dates = (STATE.allDates || []).slice().sort();
+    const s = STATE.synthese || {};
+    const gen = s.date_generation ? new Date(s.date_generation) : null;
+    const dateData = gen && !isNaN(gen) ? gen.toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric' }) : '—';
+    const today = new Date().toLocaleDateString('fr-FR', { day: '2-digit', month: 'long', year: 'numeric' });
+    const logo = (document.querySelector('.brand-logo-light') || {}).src || '';
+    const court = d => new Date(d + 'T00:00:00').toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit' });
+    const seuil = getSeuilCompetenceAcquise();
+    const legende = '<div class="legende">' + [1, 2, 3, 4].map(n => '<span><i style="background:' + PRINT_NOTE_HEX[n] + '">' + n + '</i>' + PRINT_NOTE_LIB[n] + '</span>').join('') +
+      (opts.vue === 'dates' ? '<span><i class="abs">abs</i>absent</span><span><i class="nt">·</i>présent, atelier non travaillé</span>' : '') +
+      '<span class="muted">Acquise = dernière note ≥ ' + seuil + (isRobustesseActive() ? ', validée par plusieurs moniteurs' : '') + '</span></div>';
+    const frioulBadge = function(e) {
+      const f = computeFrioul(e);
+      return f ? '<span class="fr" style="color:' + FRIOUL_ZONE_HEX[f.zone] + '">🏝 ' + f.acquises.length + '/' + f.total + ' (' + f.pct + ' %)</span>' : '';
+    };
+    const teteEleve = e => '<div class="el-head"><strong>' + esc(names[e.id] || e.nom) + '</strong>' +
+      '<span class="muted">' + (e.nb_seances || 0) + ' séance(s) / ' + dates.length + (e.moniteurs && e.moniteurs.length ? ' · ' + e.moniteurs.map(esc).join(', ') : '') + '</span>' + frioulBadge(e) + '</div>';
+
+    let corps = '';
+    if (opts.vue === 'dates') {
+      corps = eleves.map(function(e) {
+        const pres = new Set(e.dates_seances || []);
+        const coms = [];
+        const lignes = blocs.map(function(b) {
+          return '<tr class="grp"><td colspan="' + (dates.length + 2) + '">' + esc(b.groupe || 'Sans groupe') + '</td></tr>' + b.cols.map(function(at) {
+            const comp = (e.competences || {})[at];
+            const evals = studentEvaluations(comp, e, at);
+            const parDate = {}; evals.forEach(x => { parDate[x.date] = x; });
+            const der = evals[0];
+            const cells = dates.map(function(d) {
+              const x = parDate[d];
+              if (x) {
+                if (opts.commentaires) x.details.forEach(dt => { if (dt.commentaire) coms.push({ date: d, at: at, txt: dt.commentaire, mon: dt.moniteur }); });
+                return '<td class="n" style="background:' + PRINT_NOTE_HEX[x.note] + '">' + x.note + '</td>';
+              }
+              return pres.has(d) ? '<td class="nt">·</td>' : '<td class="abs">abs</td>';
+            }).join('');
+            const acq = isCompetenceAcquiseFromHistorique(comp);
+            return '<tr><td class="c">' + esc(at) + '</td>' + cells + '<td class="d">' + (der ? '<b style="color:' + PRINT_NOTE_HEX[der.note] + '">' + der.note + '</b>' + (acq ? ' ✔' : '') : '—') + '</td></tr>';
+          }).join('');
+        }).join('');
+        let comHtml = '';
+        if (opts.commentaires) {
+          const bilans = [];
+          (e.commentaires || []).forEach(function(c) {
+            if (!isCommentaireReel(c.commentaire)) return;
+            const k = c.date + '|' + c.moniteur;
+            if (!bilans.some(x => x.k === k)) bilans.push({ k: k, date: c.date, mon: c.moniteur, txt: String(c.commentaire).trim() });
+          });
+          const lst = coms.sort((a, b) => a.date.localeCompare(b.date)).map(c => '<li><b>' + court(c.date) + '</b> 🎯 ' + esc(c.at) + ' : « ' + esc(c.txt) + ' »' + (c.mon ? ' <span class="muted">— ' + esc(c.mon) + '</span>' : '') + '</li>')
+            .concat(bilans.sort((a, b) => a.date.localeCompare(b.date)).map(c => '<li><b>' + court(c.date) + '</b> 💬 Bilan : « ' + esc(c.txt) + ' »' + (c.mon ? ' <span class="muted">— ' + esc(c.mon) + '</span>' : '') + '</li>'));
+          comHtml = '<div class="coms"><div class="coms-t">Commentaires des moniteurs</div>' + (lst.length ? '<ul>' + lst.join('') + '</ul>' : '<p class="muted">Aucun commentaire écrit.</p>') + '</div>';
+        }
+        return '<section class="eleve paysage">' + teteEleve(e) + legende +
+          '<table class="mat"><thead><tr><th class="c">Compétence</th>' + dates.map(d => '<th class="dt' + (dates.length > 14 ? ' v' : '') + '"><span>' + court(d) + '</span></th>').join('') +
+            '<th class="d">Dernière</th></tr></thead><tbody>' + lignes + '</tbody></table>' + comHtml + '</section>';
+      }).join('');
+    } else {
+      corps = '<div class="radars">' + eleves.map(function(e) {
+        const r = studentRadarImage(e, opts.axes);
+        const lignes = (r.pts || []).map(p => '<tr><td>' + esc(p.label) + '</td><td class="v" style="color:' + (PRINT_NOTE_HEX[Math.round(p.value)] || '#94a3b8') + '">' +
+          (opts.axes === 'comp' ? (p.value ? p.value : '—') : String(p.value.toFixed(1)).replace('.', ',')) + '</td></tr>').join('');
+        let comHtml = '';
+        if (opts.commentaires) {
+          const der = (e.commentaires || []).filter(c => isCommentaireReel(c.commentaire)).sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
+          comHtml = der ? '<div class="coms"><div class="coms-t">Dernier bilan de séance (' + court(der.date) + (der.moniteur ? ', ' + esc(der.moniteur) : '') + ')</div><p>« ' + esc(String(der.commentaire).trim()) + ' »</p></div>' : '';
+        }
+        return '<section class="radar-bloc">' + teteEleve(e) +
+          '<div class="radar-row">' + (r.url ? '<img src="' + r.url + '" alt="Radar de ' + esc(e.nom) + '">' : '<p class="muted">Graphique indisponible.</p>') +
+            '<table class="vals"><thead><tr><th>' + (opts.axes === 'comp' ? 'Compétence' : 'Catégorie') + '</th><th>' + (opts.axes === 'comp' ? 'Note' : 'Moy. /4') + '</th></tr></thead><tbody>' + lignes + '</tbody></table></div>' +
+          '<div class="radar-leg">— surface : dernières notes ' + (opts.axes === 'comp' ? '' : '(moyenne par catégorie, non évaluée = 0) ') + '· - - - seuil acquis (' + seuil + ')</div>' + comHtml + '</section>';
+      }).join('') + '</div>';
+    }
+
+    const titre = 'Synthèse élèves — ' + (opts.vue === 'dates' ? 'détail par séance' : 'radar ' + (opts.axes === 'comp' ? 'par compétence' : 'par catégorie'));
+    const css = `
+      @page { size: A4 ${opts.vue === 'dates' ? 'landscape' : 'portrait'}; margin: 11mm 11mm 14mm;
+        @bottom-left { content: "${titre.replace(/"/g, '')} — ${esc(CONFIG.GROUPE || '').replace(/"/g, '')} — RSCC Subaquatique"; font: 8pt system-ui, sans-serif; color: #64748b; }
+        @bottom-right { content: "Page " counter(page) " / " counter(pages); font: 8pt system-ui, sans-serif; color: #64748b; } }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; background: #fff; color: #0f172a; font: 9pt/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .page { max-width: 280mm; margin: 0 auto; padding: 8mm 4mm; }
+      .toolbar { position: sticky; top: 0; z-index: 5; display: flex; gap: 10px; align-items: center; justify-content: center; padding: 10px; background: #0f172a; color: #fff; font-size: 13px; flex-wrap: wrap; }
+      .toolbar button { font: inherit; font-weight: 700; padding: 7px 14px; border-radius: 8px; border: none; cursor: pointer; background: #22d3ee; color: #04262b; }
+      .toolbar .sec { background: transparent; color: #fff; border: 1px solid #475569; }
+      header.top { display: flex; align-items: center; gap: 14px; border-bottom: 3px solid #0e7490; padding-bottom: 6px; margin-bottom: 4px; }
+      header.top img { height: 34px; } .titre { flex: 1; } .titre h1 { margin: 0; font-size: 16pt; color: #0e7490; } .titre .sous { font-size: 9.5pt; color: #334155; font-weight: 600; }
+      .meta { text-align: right; font-size: 8pt; color: #475569; line-height: 1.5; }
+      .muted { color: #94a3b8; }
+      .legende { display: flex; flex-wrap: wrap; gap: 3px 12px; font-size: 7.5pt; color: #475569; margin: 3px 0 6px; align-items: center; }
+      .legende span { display: inline-flex; align-items: center; gap: 4px; }
+      .legende i { font-style: normal; display: inline-flex; align-items: center; justify-content: center; min-width: 16px; height: 13px; padding: 0 3px; border-radius: 3px; color: #fff; font-weight: 800; font-size: 7pt; }
+      .legende i.abs { background: #e2e8f0; color: #64748b; } .legende i.nt { background: #fff; border: 1px solid #cbd5e1; color: #64748b; }
+      section.eleve { break-before: page; } section.eleve:first-of-type { break-before: auto; }
+      .el-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin: 4px 0 2px; }
+      .el-head strong { font-size: 13pt; } .el-head .muted { font-size: 8pt; color: #64748b; } .fr { margin-left: auto; font-weight: 800; font-size: 9pt; }
+      table.mat { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 7.5pt; line-height: 1.15; }
+      table.mat th, table.mat td { border: 1px solid #e2e8f0; text-align: center; padding: 1px 1px; }
+      table.mat th.c, table.mat td.c { width: 46mm; text-align: left; padding-left: 5px; }
+      table.mat th.d, table.mat td.d { width: 15mm; }
+      table.mat th { background: #f8fafc; font-size: 7.5pt; color: #334155; }
+      table.mat th.dt.v { height: 13mm; vertical-align: bottom; } table.mat th.dt.v span { writing-mode: vertical-rl; transform: rotate(180deg); display: inline-block; }
+      table.mat td.c { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      table.mat td.n { color: #fff; font-weight: 800; }
+      table.mat td.abs { background: #f1f5f9; color: #94a3b8; font-size: 6.5pt; }
+      table.mat td.nt { color: #94a3b8; }
+      table.mat tr.grp td { background: #ecfeff; color: #0e7490; font-weight: 800; font-size: 6.5pt; text-transform: uppercase; letter-spacing: .04em; text-align: left; padding: 0 5px; border-left: 2px dashed #0e7490; }
+      table.mat tbody tr { break-inside: avoid; }
+      .coms { margin-top: 6px; border: 1px solid #e2e8f0; border-radius: 8px; padding: 5px 9px; font-size: 8pt; break-inside: avoid; }
+      .coms-t { font-weight: 800; font-size: 7.5pt; text-transform: uppercase; letter-spacing: .03em; color: #0e7490; margin-bottom: 2px; }
+      .coms ul { margin: 0; padding-left: 14px; columns: 2; column-gap: 8mm; } .coms li { break-inside: avoid; margin: 1px 0; } .coms p { margin: 2px 0 0; font-style: italic; }
+      .radars { display: block; }
+      .radar-bloc { break-inside: avoid; border: 1px solid #e2e8f0; border-radius: 10px; padding: 7px 10px; margin-bottom: 5mm; height: 112mm; overflow: hidden; }
+      .radar-row { display: grid; grid-template-columns: 112mm 1fr; gap: 8px; align-items: start; }
+      .radar-row img { width: 112mm; height: auto; }
+      table.vals { width: 100%; border-collapse: collapse; font-size: 8pt; } table.vals th { text-align: left; font-size: 7.5pt; color: #64748b; border-bottom: 1px solid #cbd5e1; padding: 2px 4px; }
+      table.vals td { border-bottom: 1px solid #f1f5f9; padding: 1.5px 4px; } table.vals td.v { text-align: right; font-weight: 800; width: 18mm; }
+      .radar-leg { font-size: 7.5pt; color: #64748b; margin-top: 2px; }
+      @media print { .toolbar { display: none; } .page { padding: 0; max-width: none; } }
+    `;
+    return '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
+      '<title>' + esc(titre) + ' — ' + esc(CONFIG.GROUPE || '') + '</title><style>' + css + '</style></head><body>' +
+      '<div class="toolbar"><span>' + esc(titre) + '</span><button type="button" onclick="window.print()">🖨 Imprimer / Enregistrer en PDF</button>' +
+        '<button type="button" class="sec" onclick="window.close()">Fermer</button></div>' +
+      '<div class="page"><header class="top">' + (logo ? '<img src="' + logo + '" alt="RSCC Subaquatique">' : '') +
+        '<div class="titre"><h1>' + esc(titre) + '</h1><div class="sous">Plongeur Niveau 1 · ' + eleves.length + ' élève(s) · ' + cols.length + ' compétences actives</div></div>' +
+        '<div class="meta">RSCC Subaquatique<br>Saison ' + esc(CONFIG.SEASON || '') + ' · ' + esc(CONFIG.GROUPE || '') + '<br>Édité le ' + esc(today) + '<br>Données au ' + esc(dateData) + '</div></header>' +
+        (opts.vue === 'radar' ? legende : '') + corps +
+      '</div></body></html>';
+  }
+
+  function openSynthesePdfDialog(nomsEleves, vue) {
+    const names = buildDisplayNames(STATE.eleves || []);
+    let o = {}; try { o = JSON.parse(localStorage.getItem(LS_SYNTH_PDF) || '{}'); } catch (e) {}
+    let ov = document.getElementById('synthPdfOverlay');
+    if (!ov) {
+      ov = document.createElement('div'); ov.id = 'synthPdfOverlay'; ov.className = 'anom-overlay hidden';
+      document.body.appendChild(ov);
+      ov.addEventListener('click', ev => { if (ev.target === ov) ov.classList.add('hidden'); });
+      document.addEventListener('keydown', ev => { if (ev.key === 'Escape') ov.classList.add('hidden'); });
+    }
+    const radio = (name, val, label, hint, on) => '<label class="pal-exp-radio"><input type="radio" name="' + name + '" value="' + val + '"' + (on ? ' checked' : '') + '>' +
+      '<span><strong>' + label + '</strong><small>' + hint + '</small></span></label>';
+    const qui = nomsEleves.length === 1 ? escapeHtml(names[(STATE.eleves || []).find(e => e.nom === nomsEleves[0]).id] || nomsEleves[0]) : nomsEleves.length + ' élèves affichés';
+    ov.innerHTML = '<div class="anom-modal" role="dialog" aria-modal="true" style="max-width:500px;">' +
+      '<div class="anom-modal-head"><span class="anom-modal-title">📄 PDF de la Synthèse — ' + qui + '</span><button type="button" class="anom-modal-close" aria-label="Fermer">×</button></div>' +
+      '<p class="anom-intro">Document A4 au style du carnet de progression, toutes les compétences actives, prêt à imprimer ou à enregistrer en PDF.</p>' +
+      '<div class="pal-exp-titre">Vue</div><div class="pal-exp-radios">' +
+        radio('sp-vue', 'dates', '📋 Détail par séance', 'Compétences × mardis, page paysage par élève', vue !== 'radar') +
+        radio('sp-vue', 'radar', '🕸 Radar', 'Radar + valeurs, 2 élèves par page', vue === 'radar') + '</div>' +
+      '<div class="pal-exp-titre sp-axes-t">Branches du radar</div><div class="pal-exp-radios sp-axes">' +
+        radio('sp-axes', 'cat', 'Catégories', 'Moyenne par catégorie', studentRadarAxes !== 'comp') +
+        radio('sp-axes', 'comp', 'Compétences', 'Une branche par compétence', studentRadarAxes === 'comp') + '</div>' +
+      '<div class="pal-exp-titre">Commentaires</div>' +
+      '<label class="carnet-opt"><input type="checkbox" id="spCom"' + (o.commentaires ? ' checked' : '') + '> Inclure les commentaires d\'atelier et les bilans de séance</label>' +
+      '<div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px;">' +
+        '<button type="button" class="export-btn" id="spAnnuler">Annuler</button><button type="button" class="export-btn carnet-go" id="spGo">📄 Générer le PDF</button></div></div>';
+    ov.classList.remove('hidden');
+    const sync = function() {
+      const radar = (ov.querySelector('input[name="sp-vue"]:checked') || {}).value === 'radar';
+      ov.querySelector('.sp-axes').classList.toggle('hidden', !radar); ov.querySelector('.sp-axes-t').classList.toggle('hidden', !radar);
+    };
+    ov.querySelectorAll('input[name="sp-vue"]').forEach(i => i.addEventListener('change', sync)); sync();
+    ov.querySelector('.anom-modal-close').onclick = () => ov.classList.add('hidden');
+    ov.querySelector('#spAnnuler').onclick = () => ov.classList.add('hidden');
+    ov.querySelector('#spGo').onclick = function() {
+      const opts = { vue: ov.querySelector('input[name="sp-vue"]:checked').value, axes: ov.querySelector('input[name="sp-axes"]:checked').value,
+        commentaires: ov.querySelector('#spCom').checked, eleves: nomsEleves };
+      try { localStorage.setItem(LS_SYNTH_PDF, JSON.stringify({ commentaires: opts.commentaires })); } catch (e) {}
+      const w = window.open('', '_blank');
+      if (!w) { showToast('Fenêtre bloquée par le navigateur : autorisez les fenêtres pour ce site.', 'error'); return; }
+      w.document.open(); w.document.write(buildSynthesePdfHtml(opts)); w.document.close();
+      ov.classList.add('hidden');
+      setTimeout(function() { try { w.focus(); w.print(); } catch (err) {} }, 700);
+    };
+  }
+
   function renderStudentView() {
     const root = $('#studentContent');
     if (!root || !STATE.eleves || !STATE.referentiel) return;
@@ -4578,7 +4815,10 @@ html.side-large { --side-w: 200px; }
         '<span class="st-select-label">' + visibles.length + ' élève(s) affiché(s) :</span>' +
         '<button type="button" class="st-col-chip" data-st-bulk="dates">📋 Tout déplier — dates</button>' +
         '<button type="button" class="st-col-chip" data-st-bulk="radar">🕸 Tout déplier — radar</button>' +
-        '<button type="button" class="st-col-chip" data-st-bulk="replier">△ Tout replier</button></div>' : '') +
+        '<button type="button" class="st-col-chip" data-st-bulk="replier">△ Tout replier</button>' +
+        '<span class="st-colsep" aria-hidden="true"></span>' +
+        '<button type="button" class="st-col-chip st-pdf" data-st-pdf-all="dates">📄 PDF dates</button>' +
+        '<button type="button" class="st-col-chip st-pdf" data-st-pdf-all="radar">📄 PDF radar</button></div>' : '') +
       '<div class="st-wrap">' +
         (visibles.length ? studentGroupesHeadHtml(colonnesAffichees) : '') +
         (visibles.length ? (destroyStudentRadars(), studentRadarColonnes = colonnesAffichees, visibles.map(e => studentBandeHtml(e, colonnesAffichees, noms[e.id])).join(''))
@@ -4628,6 +4868,9 @@ html.side-large { --side-w: 200px; }
         if (!ouvert) all.click();
         setStudentRowView(row, mode);
       });
+    }));
+    $$('[data-st-pdf-all]', root).forEach(b => b.addEventListener('click', function() {
+      openSynthesePdfDialog(visibles.map(e => e.nom), b.dataset.stPdfAll);
     }));
     const tg = $('.st-chips-toggle', root);
     if (tg) tg.addEventListener('click', function() { studentChipsOpen = !chipsOpen; renderStudentView(); });
@@ -4694,6 +4937,8 @@ html.side-large { --side-w: 200px; }
 
   // Flèches (délégation) : une colonne, ou toute la bande de l'élève
   document.addEventListener('click', function(ev) {
+    const pb = ev.target.closest && ev.target.closest('[data-st-pdf]');
+    if (pb) { const row = pb.closest('.st-row'); openSynthesePdfDialog([pb.dataset.stPdf], row && row.dataset.vue === 'radar' ? 'radar' : 'dates'); return; }
     const vb = ev.target.closest && ev.target.closest('[data-st-view], [data-st-axes]');
     if (vb) {
       const row = vb.closest('.st-row');
