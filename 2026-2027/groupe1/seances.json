@@ -5333,84 +5333,91 @@
       "VDM",
       "VDM partiel"
     ],
-    "nb_comptes_rendus": 11,
+    "nb_comptes_rendus": 12,
     "comptes_rendus": [
       {
         "eleve": "Catherine",
         "atelier": "Saut droit",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "eleve": "Catherine",
         "atelier": "VDM partiel",
         "note": 1.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "VDM elle ne remplit pas le masque - demi VDM"
       },
       {
         "eleve": "Catherine",
         "atelier": "VDM",
         "note": 1.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "VDM elle ne remplit pas le masque - demi VDM"
       },
       {
         "eleve": "Catherine",
         "atelier": "Déplacements immersion",
         "note": 1.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Flottabilité difficile elle remonte et j’ai l’impression qu’elle se laisse flotter sans nager ou palmage peu efficace et du coup elle remonte \nMais cela s’est amélioré durant la séance"
       },
       {
         "eleve": "Catherine",
         "atelier": "Gestion du gilet",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Flottabilité difficile elle remonte et j’ai l’impression qu’elle se laisse flotter sans nager ou palmage peu efficace et du coup elle remonte \nMais cela s’est amélioré durant la séance"
       },
       {
         "eleve": "Catherine",
         "atelier": "Gestion de son matériel",
-        "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "note": 3.0,
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
       },
       {
         "eleve": "Catherine",
         "atelier": "Saut droit PMT",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "eleve": "Catherine",
         "atelier": "Gréage",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Saut droit",
+        "note": 2.0,
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "eleve": "Catherine",
         "atelier": "LRE expiration",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "LRE : elle avait des appréhensions et elle a fait son lâcher et reprise d’embout mais c’est un peu trop rapide (à refaire pour assurance)"
       },
       {
         "eleve": "Catherine",
         "atelier": "LRE surpression",
         "note": 2.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "LRE : elle avait des appréhensions et elle a fait son lâcher et reprise d’embout mais c’est un peu trop rapide (à refaire pour assurance)"
       },
       {
         "eleve": "Catherine",
         "atelier": "Remonté expi controlée",
         "note": 3.0,
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Pour la REEB je pense avoir fait pas mal de fois l’exercice cela paraît ok"
       }
     ]
   },
