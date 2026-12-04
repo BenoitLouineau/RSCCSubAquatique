@@ -856,6 +856,8 @@ table.cr-table tbody tr { border-top: 1px solid var(--border); }
 .frioul-borne { font-weight: 400; font-size: 11.5px; color: var(--muted); }
 .anom-modal.fa-modal { max-width: 780px; max-height: calc(100vh - 100px); display: flex; flex-direction: column; }
 .fa-liste { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; border: 1px solid var(--border); border-radius: 10px; padding: 0 10px 6px; }
+.fa-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin: 4px 0 10px; }
+.fa-tools .fa-legende { margin: 0; }
 .fa-legende { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; font-size: 12px; margin: 4px 0 10px; }
 .fa-legende span { display: inline-flex; align-items: center; gap: 5px; }
 .fa-legende i { display: inline-block; width: 18px; height: 6px; border-radius: 99px; }
@@ -4401,15 +4403,15 @@ html.side-large { --side-w: 200px; }
       '<div class="st-scroll"><table class="st-table"><tbody><tr>' + cells + '</tr></tbody></table></div>' +
       '<div class="st-radar hidden">' +
         '<div class="st-radar-head"><div class="st-seg" role="group" aria-label="Branches du radar">' +
-          '<button type="button" data-st-axes="cat"' + (studentRadarAxes === 'cat' ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>Catégories</button>' +
-          '<button type="button" data-st-axes="comp"' + (studentRadarAxes === 'comp' ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>Compétences</button></div>' +
+          '<button type="button" data-st-axes="comp"' + (studentRadarAxes === 'comp' ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>Compétences</button>' +
+          '<button type="button" data-st-axes="cat"' + (studentRadarAxes === 'cat' ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>Catégories</button></div>' +
           '<span class="st-radar-leg"><span class="st-radar-sw eleve"></span>Dernières notes <span class="st-radar-sw seuil"></span>Seuil acquis (' + getSeuilCompetenceAcquise() + ')</span></div>' +
         '<div class="st-radar-canvas"><canvas aria-label="Radar des compétences de ' + escapeHtml(nomAffiche || e.nom) + '"></canvas></div>' +
       '</div>' +
     '</div>';
   }
   // ---------- Vue radar d'une bande dépliée ----------
-  let studentRadarAxes = 'cat';           // 'cat' (une branche par catégorie) | 'comp' (une par compétence)
+  let studentRadarAxes = 'comp';           // 'cat' (une branche par catégorie) | 'comp' (une par compétence)
   let studentRadarColonnes = [];          // compétences affichées dans la Synthèse (respecte « ateliers utiles »)
   const studentRadarCharts = {};          // id élève → Chart
   function destroyStudentRadars() {
@@ -4608,9 +4610,9 @@ html.side-large { --side-w: 200px; }
           const der = (e.commentaires || []).filter(c => isCommentaireReel(c.commentaire)).sort((a, b) => String(b.date).localeCompare(String(a.date)))[0];
           comHtml = der ? '<div class="coms"><div class="coms-t">Dernier bilan de séance (' + court(der.date) + (der.moniteur ? ', ' + esc(der.moniteur) : '') + ')</div><p>« ' + esc(String(der.commentaire).trim()) + ' »</p></div>' : '';
         }
-        return '<section class="radar-bloc">' + teteEleve(e) +
+        return '<section class="radar-bloc">' + teteEleve(e) + legende +
           '<div class="radar-row">' + (r.url ? '<img src="' + r.url + '" alt="Radar de ' + esc(e.nom) + '">' : '<p class="muted">Graphique indisponible.</p>') +
-            '<table class="vals"><thead><tr><th>' + (opts.axes === 'comp' ? 'Compétence' : 'Catégorie') + '</th><th>' + (opts.axes === 'comp' ? 'Note' : 'Moy. /4') + '</th></tr></thead><tbody>' + lignes + '</tbody></table></div>' +
+            '<table class="vals' + (opts.axes === 'comp' ? ' comp' : '') + '"><thead><tr><th>' + (opts.axes === 'comp' ? 'Compétence' : 'Catégorie') + '</th><th>' + (opts.axes === 'comp' ? 'Note' : 'Moy. /4') + '</th></tr></thead><tbody>' + lignes + '</tbody></table></div>' +
           '<div class="radar-leg">— surface : dernières notes ' + (opts.axes === 'comp' ? '' : '(moyenne par catégorie, non évaluée = 0) ') + '· - - - seuil acquis (' + seuil + ')</div>' + comHtml + '</section>';
       }).join('') + '</div>';
     }
@@ -4653,11 +4655,12 @@ html.side-large { --side-w: 200px; }
       .coms-t { font-weight: 800; font-size: 7.5pt; text-transform: uppercase; letter-spacing: .03em; color: #0e7490; margin-bottom: 2px; }
       .coms ul { margin: 0; padding-left: 14px; columns: 2; column-gap: 8mm; } .coms li { break-inside: avoid; margin: 1px 0; } .coms p { margin: 2px 0 0; font-style: italic; }
       .radars { display: block; }
-      .radar-bloc { break-inside: avoid; border: 1px solid #e2e8f0; border-radius: 10px; padding: 7px 10px; margin-bottom: 5mm; height: 112mm; overflow: hidden; }
-      .radar-row { display: grid; grid-template-columns: 112mm 1fr; gap: 8px; align-items: start; }
-      .radar-row img { width: 112mm; height: auto; }
+      .radar-bloc { break-inside: avoid; border: 1px solid #e2e8f0; border-radius: 10px; padding: 6px 10px; margin-bottom: 3mm; }
+      .radar-row { display: grid; grid-template-columns: 98mm 1fr; gap: 8px; align-items: start; }
+      .radar-row img { width: 98mm; height: auto; }
       table.vals { width: 100%; border-collapse: collapse; font-size: 8pt; } table.vals th { text-align: left; font-size: 7.5pt; color: #64748b; border-bottom: 1px solid #cbd5e1; padding: 2px 4px; }
       table.vals td { border-bottom: 1px solid #f1f5f9; padding: 1.5px 4px; } table.vals td.v { text-align: right; font-weight: 800; width: 18mm; }
+      table.vals.comp { font-size: 7.3pt; line-height: 1.1; } table.vals.comp td { padding: 0.6px 4px; }
       .radar-leg { font-size: 7.5pt; color: #64748b; margin-top: 2px; }
       @media print { .toolbar { display: none; } .page { padding: 0; max-width: none; } }
     `;
@@ -4668,7 +4671,7 @@ html.side-large { --side-w: 200px; }
       '<div class="page"><header class="top">' + (logo ? '<img src="' + logo + '" alt="RSCC Subaquatique">' : '') +
         '<div class="titre"><h1>' + esc(titre) + '</h1><div class="sous">Plongeur Niveau 1 · ' + eleves.length + ' élève(s) · ' + cols.length + ' compétences actives</div></div>' +
         '<div class="meta">RSCC Subaquatique<br>Saison ' + esc(CONFIG.SEASON || '') + ' · ' + esc(CONFIG.GROUPE || '') + '<br>Édité le ' + esc(today) + '<br>Données au ' + esc(dateData) + '</div></header>' +
-        (opts.vue === 'radar' ? legende : '') + corps +
+        corps +
       '</div></body></html>';
   }
 
@@ -4692,8 +4695,8 @@ html.side-large { --side-w: 200px; }
         radio('sp-vue', 'dates', '📋 Détail par séance', 'Compétences × mardis, page paysage par élève', vue !== 'radar') +
         radio('sp-vue', 'radar', '🕸 Radar', 'Radar + valeurs, 2 élèves par page', vue === 'radar') + '</div>' +
       '<div class="pal-exp-titre sp-axes-t">Branches du radar</div><div class="pal-exp-radios sp-axes">' +
-        radio('sp-axes', 'cat', 'Catégories', 'Moyenne par catégorie', studentRadarAxes !== 'comp') +
-        radio('sp-axes', 'comp', 'Compétences', 'Une branche par compétence', studentRadarAxes === 'comp') + '</div>' +
+        radio('sp-axes', 'comp', 'Compétences', 'Une branche par compétence', studentRadarAxes !== 'cat') +
+        radio('sp-axes', 'cat', 'Catégories', 'Moyenne par catégorie', studentRadarAxes === 'cat') + '</div>' +
       '<div class="pal-exp-titre">Commentaires</div>' +
       '<label class="carnet-opt"><input type="checkbox" id="spCom"' + (o.commentaires ? ' checked' : '') + '> Inclure les commentaires d\'atelier et les bilans de séance</label>' +
       '<div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px;">' +
@@ -5761,7 +5764,7 @@ html.side-large { --side-w: 200px; }
         const liste = arr => arr.map(x => '<span class="fa-el"><span class="note-dot ' + (x.note != null ? noteClass(x.note) : 'n0') + '"></span>' +
           nomEleve(x.e) + ' <span class="fa-el-note">(' + (x.note != null ? x.note : '—') + ')</span></span>').join('');
         // Ligne dépliable : un clic montre qui l'a acquise et qui ne l'a pas encore (dernière note)
-        return '<details class="fa-item fz-' + frioulZone(pct) + '"><summary class="fa-ligne">' +
+        return '<details class="fa-item fz-' + frioulZone(pct) + '" open><summary class="fa-ligne">' +
             '<span class="fa-nom"><span class="fa-chev" aria-hidden="true">▸</span>' + escapeHtml(n) + '</span>' +
             '<span class="fa-cat">' + escapeHtml(getCategorieForAtelier(n) || '—') + '</span>' +
             '<span class="fa-val"><span class="fa-bar"><span style="width:' + pct + '%"></span></span>' +
@@ -5789,14 +5792,28 @@ html.side-large { --side-w: 200px; }
         '<button type="button" class="anom-modal-close" aria-label="Fermer">×</button></div>' +
       '<p class="anom-intro">Pour être prêt pour la sortie en mer, l\'élève doit avoir <strong>acquis les ' + noms.length + ' compétences</strong> ci-dessous ' +
         '(note ≥ ' + getSeuilCompetenceAcquise() + (isRobustesseActive() ? ', validée par plusieurs moniteurs' : '') + '). ' +
-        'Pour chacune : combien d\'élèves du groupe (' + eleves.length + ' élèves suivis) l\'ont déjà acquise. Touchez une compétence pour voir le détail par élève.</p>' +
-      legendeZones +
+        'Pour chacune : combien d\'élèves du groupe (' + eleves.length + ' élèves suivis) l\'ont déjà acquise. Touchez une compétence pour replier ou déplier son détail par élève.</p>' +
+      '<div class="fa-tools">' + legendeZones +
+        '<button type="button" class="st-col-chip fa-toggle-all" aria-expanded="true">▴ Tout replier</button></div>' +
       '<div class="fa-liste"><div class="fa-ligne fa-entete" aria-hidden="true"><span>Compétence</span><span class="fa-cat">Catégorie</span><span>Acquise par</span></div>' + lignes + '</div>' +
       (inactives.length ? '<details class="fa-inactives"><summary>' + inactives.length + ' compétence(s) cochée(s) Frioul mais pas encore ouvertes (inactives), non comptées</summary>' +
         '<p>' + inactives.map(escapeHtml).join(', ') + '.</p></details>' : '') +
       '<div class="fa-actions"><p class="fa-lock">🔒 Liste lue dans la colonne <em>Frioul</em> de l\'onglet Ateliers du classeur — non modifiable depuis le rapport.</p>' +
         '<button type="button" class="export-btn carnet-go" data-frioul-pdf>📄 PDF sortie Frioul (encadrants)</button></div></div>';
     ov.classList.remove('hidden');
+    // Détail des élèves déplié par défaut ; un bouton replie / déplie toutes les compétences
+    const tgl = ov.querySelector('.fa-toggle-all');
+    const majTgl = function() {
+      const tousOuverts = Array.from(ov.querySelectorAll('.fa-item')).every(d => d.open);
+      tgl.textContent = tousOuverts ? '▴ Tout replier' : '▾ Tout déplier';
+      tgl.setAttribute('aria-expanded', tousOuverts ? 'true' : 'false');
+    };
+    tgl.addEventListener('click', function() {
+      const ouvrir = tgl.getAttribute('aria-expanded') !== 'true';
+      ov.querySelectorAll('.fa-item').forEach(d => { d.open = ouvrir; });
+      majTgl();
+    });
+    ov.querySelectorAll('.fa-item').forEach(d => d.addEventListener('toggle', majTgl));
   }
   document.addEventListener('click', function(ev) {
     const b = ev.target.closest && ev.target.closest('[data-frioul-attendus]');
