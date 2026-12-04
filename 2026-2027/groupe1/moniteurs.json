@@ -105,18 +105,20 @@
   {
     "id": "catherine",
     "nom": "Catherine",
-    "nb_seances_animees": 2,
+    "nb_seances_animees": 3,
     "dates_seances": [
       "2026-11-03",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-01"
     ],
-    "nb_eleves_suivis": 2,
+    "nb_eleves_suivis": 3,
     "eleves_suivis": [
+      "Catherine",
       "Kévin D",
       "Patricia"
     ],
-    "nb_comptes_rendus": 14,
-    "nb_evaluations_notees": 14
+    "nb_comptes_rendus": 25,
+    "nb_evaluations_notees": 25
   },
   {
     "id": "christophe",
