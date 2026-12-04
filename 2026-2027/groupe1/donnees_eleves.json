@@ -6817,7 +6817,7 @@
     "date": "2026-12-01",
     "moniteur": "Catherine",
     "presence": "Présent",
-    "statut": "En cours d'acquisition"
+    "statut": "Acquis"
   },
   {
     "eleve": "Catherine",
@@ -6834,6 +6834,16 @@
     "genre": "",
     "categorie": "Gréage",
     "competence": "Gréage",
+    "date": "2026-12-01",
+    "moniteur": "Catherine",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Catherine",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
     "date": "2026-12-01",
     "moniteur": "Catherine",
     "presence": "Présent",
