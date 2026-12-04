@@ -1,11 +1,11 @@
 {
-  "date_generation": "2026-12-04T12:19:52",
+  "date_generation": "2026-12-04T12:24:52",
   "nb_eleves": 12,
   "nb_moniteurs": 10,
   "nb_seances": 9,
   "nb_soirees": 9,
   "nb_encadrements": 51,
-  "nb_comptes_rendus": 687,
+  "nb_comptes_rendus": 688,
   "nb_competences_referencees": 44,
   "nb_competences_frioul": 18,
   "groupes": [
@@ -131,7 +131,7 @@
     {
       "atelier": "Gestion de son matériel",
       "nb_evaluations": 42,
-      "moyenne": 3.14,
+      "moyenne": 3.17,
       "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
@@ -238,8 +238,8 @@
     },
     {
       "atelier": "Saut droit",
-      "nb_evaluations": 24,
-      "moyenne": 3.25,
+      "nb_evaluations": 25,
+      "moyenne": 3.2,
       "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
@@ -333,7 +333,7 @@
     {
       "eleve": "Catherine",
       "nb_ateliers_evalues": 22,
-      "moyenne_generale": 2.19
+      "moyenne_generale": 2.24
     },
     {
       "eleve": "Guillaume",
@@ -377,7 +377,15 @@
     "moniteurs_hors_referentiel": [],
     "moniteurs_referentiel_jamais_actifs": [],
     "ateliers_hors_referentiel": [],
-    "comptes_rendus_doublons": [],
+    "comptes_rendus_doublons": [
+      {
+        "date_seance": "2026-12-01",
+        "moniteur": "Catherine",
+        "eleve": "Catherine",
+        "atelier": "Saut droit",
+        "occurrences": 2
+      }
+    ],
     "sans_debrief_moniteurs_hors_referentiel": [],
     "sans_debrief_avec_cr": [
       {
