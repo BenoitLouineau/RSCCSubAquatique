@@ -3686,8 +3686,8 @@
     "competences": {
       "Gestion de son matériel": {
         "nb_evaluations": 5,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.6,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.8,
         "historique": [
           {
             "date": "2026-10-06",
@@ -3711,7 +3711,7 @@
           },
           {
             "date": "2026-12-01",
-            "note": 2.0,
+            "note": 3.0,
             "moniteur": "Catherine"
           }
         ]
@@ -4071,14 +4071,19 @@
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 2.0,
-        "moyenne_notes": 2.5,
+        "moyenne_notes": 2.33,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-01",
+            "note": 2.0,
+            "moniteur": "Catherine"
           },
           {
             "date": "2026-12-01",
@@ -4463,78 +4468,85 @@
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Saut droit",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "VDM partiel",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "VDM elle ne remplit pas le masque - demi VDM"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "VDM",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "VDM elle ne remplit pas le masque - demi VDM"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Déplacements immersion",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Flottabilité difficile elle remonte et j’ai l’impression qu’elle se laisse flotter sans nager ou palmage peu efficace et du coup elle remonte \nMais cela s’est amélioré durant la séance"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Gestion du gilet",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Flottabilité difficile elle remonte et j’ai l’impression qu’elle se laisse flotter sans nager ou palmage peu efficace et du coup elle remonte \nMais cela s’est amélioré durant la séance"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Gestion de son matériel",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Saut droit PMT",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Gréage",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
+      },
+      {
+        "date": "2026-12-01",
+        "moniteur": "Catherine",
+        "atelier": "Saut droit",
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "LRE expiration",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "LRE : elle avait des appréhensions et elle a fait son lâcher et reprise d’embout mais c’est un peu trop rapide (à refaire pour assurance)"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "LRE surpression",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "LRE : elle avait des appréhensions et elle a fait son lâcher et reprise d’embout mais c’est un peu trop rapide (à refaire pour assurance)"
       },
       {
         "date": "2026-12-01",
         "moniteur": "Catherine",
         "atelier": "Remonté expi controlée",
-        "commentaire": "Aucun commentaire",
-        "commentaire_atelier": "Aucun commentaire"
+        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
+        "commentaire_atelier": "Pour la REEB je pense avoir fait pas mal de fois l’exercice cela paraît ok"
       }
     ]
   },
