@@ -2219,7 +2219,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Première découverte du palmage. Beaucoup de mouvement de pédalier comme beaucoup de débutants. Explications données individuellement dans leur ligne d'eau pour un mouvement idéal attendu. Un mieux noté pour la fin de session. Encourageant pour la suite."
       },
       {
@@ -3228,7 +3228,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Première séance de palmage avec mouvement de pédalier là aussi. Explications et correction apportée dans la ligne d'eau. Un léger mieux constaté en fin de séance"
       },
       {
@@ -4957,7 +4957,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Très aquatique et certainement déjà habitué à porter des palmes et s'en servir. Encourageant pour la suite."
       },
       {
@@ -5748,7 +5748,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Première séance de palmage avec mouvement de pédalier là aussi. Explications et correction apportée dans la ligne d'eau. Un léger mieux constaté en fin de séance"
       },
       {
@@ -7258,7 +7258,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Léger mouvement de pédale mais après explication dans la ligne d'eau, le mouvement a été vite corrigé et ce jusqu'à la fin de la session. Élève sérieux dans l'apprentissage et semble très aquatique. C'est encourageant pour la suite."
       },
       {
@@ -7662,19 +7662,14 @@
     "nb_competences_travaillees": 22,
     "competences": {
       "Gréage": {
-        "nb_evaluations": 5,
+        "nb_evaluations": 4,
         "derniere_note": 4.0,
-        "moyenne_notes": 2.8,
+        "moyenne_notes": 3.0,
         "historique": [
           {
             "date": "2026-09-29",
             "note": 1.0,
             "moniteur": "Carine"
-          },
-          {
-            "date": "2026-09-29",
-            "note": 2.0,
-            "moniteur": "Benoit L"
           },
           {
             "date": "2026-10-13",
@@ -7689,6 +7684,23 @@
           {
             "date": "2026-11-24",
             "note": 4.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Palmage (nage)": {
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.5,
+        "historique": [
+          {
+            "date": "2026-09-29",
+            "note": 2.0,
+            "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-11-24",
+            "note": 3.0,
             "moniteur": "Virginie"
           }
         ]
@@ -8031,18 +8043,6 @@
           }
         ]
       },
-      "Palmage (nage)": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
-        "historique": [
-          {
-            "date": "2026-11-24",
-            "note": 3.0,
-            "moniteur": "Virginie"
-          }
-        ]
-      },
       "Remonté expi controlée": {
         "nb_evaluations": 1,
         "derniere_note": 3.0,
@@ -8067,8 +8067,8 @@
       {
         "date": "2026-09-29",
         "moniteur": "Benoit L",
-        "atelier": "Gréage",
-        "commentaire": "Aucun commentaire",
+        "atelier": "Palmage (nage)",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Élève sérieux et attentif aux explications et mouvement pédalier rapidement remplacé par l'attendu du geste du palmage. C'est encourageant pour la suite."
       },
       {
@@ -9915,7 +9915,7 @@
         "date": "2026-09-29",
         "moniteur": "Benoit L",
         "atelier": "Palmage (nage)",
-        "commentaire": "Aucun commentaire",
+        "commentaire": "Initiation 1ère séance de nage avec Plames",
         "commentaire_atelier": "Des petits mouvements de type pédalier de temps en temps mais sait se reprendre pour s'appliquer au mouvement de palmage pointe de pied tendu"
       },
       {
