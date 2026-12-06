@@ -5333,7 +5333,7 @@
       "VDM",
       "VDM partiel"
     ],
-    "nb_comptes_rendus": 12,
+    "nb_comptes_rendus": 11,
     "comptes_rendus": [
       {
         "eleve": "Catherine",
@@ -5390,13 +5390,6 @@
         "note": 2.0,
         "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
         "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
-      },
-      {
-        "eleve": "Catherine",
-        "atelier": "Saut droit",
-        "note": 2.0,
-        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
-        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "eleve": "Catherine",
