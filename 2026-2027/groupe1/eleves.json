@@ -4071,19 +4071,14 @@
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 2,
         "derniere_note": 2.0,
-        "moyenne_notes": 2.33,
+        "moyenne_notes": 2.5,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Véronique"
-          },
-          {
-            "date": "2026-12-01",
-            "note": 2.0,
-            "moniteur": "Catherine"
           },
           {
             "date": "2026-12-01",
@@ -4519,13 +4514,6 @@
         "atelier": "Gréage",
         "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
         "commentaire_atelier": "Ne sait pas encore bien monter son matos ( boucle mais sinon c’est ok)"
-      },
-      {
-        "date": "2026-12-01",
-        "moniteur": "Catherine",
-        "atelier": "Saut droit",
-        "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
-        "commentaire_atelier": "Saut droit - elle saute en essayant de rejoindre ses deux jambes et finalement atterri dans l’eau de travers."
       },
       {
         "date": "2026-12-01",
