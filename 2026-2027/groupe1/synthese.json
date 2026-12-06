@@ -1,5 +1,5 @@
 {
-  "date_generation": "2026-12-06T14:35:58",
+  "date_generation": "2026-12-06T14:40:58",
   "nb_eleves": 12,
   "nb_moniteurs": 10,
   "nb_seances": 9,
@@ -103,8 +103,8 @@
   "acquisition_par_atelier": [
     {
       "atelier": "Gréage",
-      "nb_evaluations": 68,
-      "moyenne": 3.06,
+      "nb_evaluations": 67,
+      "moyenne": 3.07,
       "note_min": 1.0,
       "note_max": 4.0,
       "notable": true,
@@ -273,6 +273,15 @@
       "compte_dans_moyenne": true
     },
     {
+      "atelier": "Palmage (nage)",
+      "nb_evaluations": 13,
+      "moyenne": 2.0,
+      "note_min": 1.0,
+      "note_max": 3.0,
+      "notable": true,
+      "compte_dans_moyenne": false
+    },
+    {
       "atelier": "Phoque",
       "nb_evaluations": 13,
       "moyenne": 2.69,
@@ -287,15 +296,6 @@
       "moyenne": 2.92,
       "note_min": 2.0,
       "note_max": 4.0,
-      "notable": true,
-      "compte_dans_moyenne": false
-    },
-    {
-      "atelier": "Palmage (nage)",
-      "nb_evaluations": 12,
-      "moyenne": 2.0,
-      "note_min": 1.0,
-      "note_max": 3.0,
       "notable": true,
       "compte_dans_moyenne": false
     },
