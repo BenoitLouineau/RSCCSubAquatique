@@ -148,5 +148,15 @@
     "horodatage": "2026-12-02T00:56:43",
     "nb_declarations": 1,
     "a_des_cr": false
+  },
+  {
+    "id": "2026-12-08_nicos",
+    "date_seance": "2026-12-08",
+    "moniteur": "Nicos",
+    "mention": "",
+    "role_dp": false,
+    "horodatage": "2026-12-08T23:38:29",
+    "nb_declarations": 1,
+    "a_des_cr": false
   }
 ]
