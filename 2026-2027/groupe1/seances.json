@@ -6049,5 +6049,602 @@
         "commentaire_atelier": "Aucun commentaire"
       }
     ]
+  },
+  {
+    "id": "2026-12-08_benoit-p",
+    "date_seance": "2026-12-08",
+    "moniteur": "Benoit P",
+    "nb_eleves": 2,
+    "eleves": [
+      "Abderrahmane",
+      "Guillaume"
+    ],
+    "ateliers_traites": [
+      "360°",
+      "Déplacements immersion",
+      "Gestion du gilet",
+      "LRE expiration",
+      "LRE surpression",
+      "Mise en sécu surface",
+      "Phoque",
+      "Remonté expi controlée",
+      "Saut droit",
+      "VDM",
+      "Vitesse de remontée"
+    ],
+    "nb_comptes_rendus": 22,
+    "comptes_rendus": [
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Remonté expi controlée",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "VDM",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "On a poussé le bouchon : 10m de nage sans masque."
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "360°",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Vitesse de remontée",
+        "note": 3.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "LRE expiration",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Phoque",
+        "note": 3.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Mise en sécu surface",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "LRE surpression",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Gestion du gilet",
+        "note": 2.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Déplacements immersion",
+        "note": 3.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Abderrahmane",
+        "atelier": "Saut droit",
+        "note": 4.0,
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "360°",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Déplacements immersion",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Vitesse de remontée",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Saut droit",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Gestion du gilet",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Remonté expi controlée",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "LRE expiration",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Phoque",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "LRE surpression",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "VDM",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "On a poussé le bouchon : nage de 10m dans masque"
+      },
+      {
+        "eleve": "Guillaume",
+        "atelier": "Mise en sécu surface",
+        "note": 4.0,
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_carine",
+    "date_seance": "2026-12-08",
+    "moniteur": "Carine",
+    "nb_eleves": 1,
+    "eleves": [
+      "Patricia"
+    ],
+    "ateliers_traites": [
+      "DBN",
+      "Dégréage",
+      "Déplacements immersion",
+      "Gestion de son matériel",
+      "Gestion du gilet",
+      "Gréage",
+      "LRE surpression",
+      "Poumon Ballast",
+      "Saut droit",
+      "Sortie de l'eau",
+      "VDM partiel"
+    ],
+    "nb_comptes_rendus": 11,
+    "comptes_rendus": [
+      {
+        "eleve": "Patricia",
+        "atelier": "Déplacements immersion",
+        "note": 2.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "VDM partiel",
+        "note": 1.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Gestion du gilet",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Poumon Ballast",
+        "note": 2.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "DBN",
+        "note": 2.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Sortie de l'eau",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Gestion de son matériel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Gréage",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Saut droit",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "Dégréage",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Patricia",
+        "atelier": "LRE surpression",
+        "note": 2.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_virginie",
+    "date_seance": "2026-12-08",
+    "moniteur": "Virginie",
+    "nb_eleves": 2,
+    "eleves": [
+      "Aubrée",
+      "Camille"
+    ],
+    "ateliers_traites": [
+      "360°",
+      "DBN",
+      "Dégréage",
+      "Déplacements immersion",
+      "Gestion de son matériel",
+      "Gestion du gilet",
+      "Gréage",
+      "LRE expiration",
+      "LRE surpression",
+      "Mise en sécu surface",
+      "Palmage (nage)",
+      "Phoque",
+      "Poumon Ballast",
+      "Remonté expi controlée",
+      "Saut droit",
+      "Signes",
+      "Soin au materiel",
+      "Sortie de l'eau",
+      "VDM partiel",
+      "Vitesse de remontée"
+    ],
+    "nb_comptes_rendus": 40,
+    "comptes_rendus": [
+      {
+        "eleve": "Aubrée",
+        "atelier": "Palmage (nage)",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "DBN",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Déplacements immersion",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Dégréage",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Gestion de son matériel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Signes",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "LRE expiration",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "LRE surpression",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Gréage",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "VDM partiel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Sortie de l'eau",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Phoque",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Saut droit",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Poumon Ballast",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "360°",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Remonté expi controlée",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Vitesse de remontée",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Mise en sécu surface",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Soin au materiel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Aubrée",
+        "atelier": "Gestion du gilet",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "LRE surpression",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Phoque",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "LRE expiration",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Vitesse de remontée",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Mise en sécu surface",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Gestion du gilet",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "DBN",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Soin au materiel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Saut droit",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Palmage (nage)",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Remonté expi controlée",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "VDM partiel",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Gréage",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Dégréage",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Poumon Ballast",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Déplacements immersion",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Gestion de son matériel",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "360°",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Signes",
+        "note": 3.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Camille",
+        "atelier": "Sortie de l'eau",
+        "note": 4.0,
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      }
+    ]
   }
 ]
