@@ -28,7 +28,7 @@
   {
     "id": "benoit-p",
     "nom": "Benoit P",
-    "nb_seances_animees": 9,
+    "nb_seances_animees": 10,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -38,7 +38,8 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "nb_eleves_suivis": 10,
     "eleves_suivis": [
@@ -53,20 +54,21 @@
       "Nabiyu",
       "Patricia"
     ],
-    "nb_comptes_rendus": 124,
-    "nb_evaluations_notees": 124
+    "nb_comptes_rendus": 146,
+    "nb_evaluations_notees": 146
   },
   {
     "id": "carine",
     "nom": "Carine",
-    "nb_seances_animees": 4,
+    "nb_seances_animees": 5,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-08"
     ],
-    "nb_eleves_suivis": 7,
+    "nb_eleves_suivis": 8,
     "eleves_suivis": [
       "Abderrahmane",
       "Amir",
@@ -74,10 +76,11 @@
       "Guillaume",
       "Hanane",
       "Mohamed",
-      "Nabiyu"
+      "Nabiyu",
+      "Patricia"
     ],
-    "nb_comptes_rendus": 30,
-    "nb_evaluations_notees": 30
+    "nb_comptes_rendus": 41,
+    "nb_evaluations_notees": 41
   },
   {
     "id": "carlos",
@@ -194,23 +197,26 @@
   {
     "id": "virginie",
     "nom": "Virginie",
-    "nb_seances_animees": 4,
+    "nb_seances_animees": 5,
     "dates_seances": [
       "2026-11-03",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
-    "nb_eleves_suivis": 5,
+    "nb_eleves_suivis": 7,
     "eleves_suivis": [
       "Amir",
+      "Aubrée",
+      "Camille",
       "Catherine",
       "Guillaume",
       "Mohamed",
       "Patricia"
     ],
-    "nb_comptes_rendus": 88,
-    "nb_evaluations_notees": 88
+    "nb_comptes_rendus": 128,
+    "nb_evaluations_notees": 128
   },
   {
     "id": "veronique",
