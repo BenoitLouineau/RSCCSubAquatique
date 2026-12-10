@@ -402,7 +402,7 @@
   {
     "id": "exam-pmt-100m",
     "nom": "Exam PMT 100m",
-    "actif": false,
+    "actif": true,
     "notable": true,
     "compte_dans_moyenne": false,
     "compte_dans_stats": true,
