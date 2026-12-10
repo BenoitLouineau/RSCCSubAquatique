@@ -3,14 +3,15 @@
     "id": "abderrahmane",
     "nom": "Abderrahmane",
     "caci": true,
-    "nb_seances": 6,
+    "nb_seances": 7,
     "dates_seances": [
       "2026-10-06",
       "2026-10-13",
       "2026-10-27",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit L",
@@ -19,7 +20,7 @@
       "Carlos",
       "Nicos"
     ],
-    "nb_competences_travaillees": 20,
+    "nb_competences_travaillees": 21,
     "competences": {
       "DBN": {
         "nb_evaluations": 4,
@@ -113,9 +114,9 @@
         ]
       },
       "VDM": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 4.0,
-        "moyenne_notes": 3.75,
+        "moyenne_notes": 3.8,
         "historique": [
           {
             "date": "2026-10-13",
@@ -136,6 +137,11 @@
             "date": "2026-11-24",
             "note": 4.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
@@ -206,9 +212,9 @@
         ]
       },
       "Gestion du gilet": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
+        "nb_evaluations": 3,
+        "derniere_note": 2.0,
+        "moyenne_notes": 2.33,
         "historique": [
           {
             "date": "2026-11-03",
@@ -218,6 +224,11 @@
           {
             "date": "2026-11-10",
             "note": 3.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
             "moniteur": "Benoit P"
           }
         ]
@@ -276,7 +287,7 @@
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -289,13 +300,18 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Vitesse de remontée": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.5,
+        "moyenne_notes": 3.33,
         "historique": [
           {
             "date": "2026-11-10",
@@ -306,13 +322,18 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "360°": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.33,
         "historique": [
           {
             "date": "2026-11-10",
@@ -323,13 +344,18 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.5,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.67,
         "historique": [
           {
             "date": "2026-11-10",
@@ -340,54 +366,91 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "LRE surpression": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "LRE expiration": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Remonté expi controlée": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
+          }
+        ]
+      },
+      "Phoque": {
+        "nb_evaluations": 1,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.0,
+        "historique": [
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Benoit P"
           }
         ]
       }
@@ -714,6 +777,83 @@
         "atelier": "VDM",
         "commentaire": "Aucun commentaire",
         "commentaire_atelier": "Masque à la main"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Remonté expi controlée",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "VDM",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "On a poussé le bouchon : 10m de nage sans masque."
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "360°",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Vitesse de remontée",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "LRE expiration",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Phoque",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "LRE surpression",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Saut droit",
+        "commentaire": "Je pense qu'Abdou aime avoir un nouveau défi de progression a chaque séance. Il aime le challenge.",
+        "commentaire_atelier": "Aucun commentaire"
       }
     ]
   },
@@ -1662,7 +1802,7 @@
     "id": "aubree",
     "nom": "Aubrée",
     "caci": true,
-    "nb_seances": 9,
+    "nb_seances": 10,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -1672,7 +1812,8 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit L",
@@ -1681,24 +1822,180 @@
       "Carlos",
       "Christophe",
       "Nicos",
+      "Virginie",
       "Véronique"
     ],
     "nb_competences_travaillees": 24,
     "competences": {
       "Palmage (nage)": {
-        "nb_evaluations": 1,
-        "derniere_note": 1.0,
-        "moyenne_notes": 1.0,
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.0,
         "historique": [
           {
             "date": "2026-09-29",
             "note": 1.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.67,
+        "historique": [
+          {
+            "date": "2026-10-06",
+            "note": 3.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-10-27",
+            "note": 4.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Poumon Ballast": {
+        "nb_evaluations": 5,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.8,
+        "historique": [
+          {
+            "date": "2026-10-06",
+            "note": 2.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-10-27",
+            "note": 2.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-11-03",
+            "note": 3.0,
+            "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-11-17",
+            "note": 4.0,
+            "moniteur": "Carine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Déplacements immersion": {
+        "nb_evaluations": 7,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.57,
+        "historique": [
+          {
+            "date": "2026-10-06",
+            "note": 2.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-10-27",
+            "note": 3.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-11-03",
+            "note": 2.0,
+            "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-11-17",
+            "note": 2.0,
+            "moniteur": "Carine"
+          },
+          {
+            "date": "2026-11-24",
+            "note": 3.0,
+            "moniteur": "Carlos"
+          },
+          {
+            "date": "2026-12-01",
+            "note": 3.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Vitesse de remontée": {
+        "nb_evaluations": 5,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.8,
+        "historique": [
+          {
+            "date": "2026-10-06",
+            "note": 2.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-10-27",
+            "note": 3.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-11-24",
+            "note": 3.0,
+            "moniteur": "Carlos"
+          },
+          {
+            "date": "2026-12-01",
+            "note": 3.0,
+            "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Gestion du gilet": {
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.67,
+        "historique": [
+          {
+            "date": "2026-10-06",
+            "note": 2.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-11-03",
+            "note": 3.0,
+            "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Dégréage": {
+        "nb_evaluations": 6,
         "derniere_note": 4.0,
         "moyenne_notes": 3.5,
         "historique": [
@@ -1709,131 +2006,6 @@
           },
           {
             "date": "2026-10-27",
-            "note": 4.0,
-            "moniteur": "Nicos"
-          }
-        ]
-      },
-      "Poumon Ballast": {
-        "nb_evaluations": 4,
-        "derniere_note": 4.0,
-        "moyenne_notes": 2.75,
-        "historique": [
-          {
-            "date": "2026-10-06",
-            "note": 2.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-10-27",
-            "note": 2.0,
-            "moniteur": "Nicos"
-          },
-          {
-            "date": "2026-11-03",
-            "note": 3.0,
-            "moniteur": "Benoit L"
-          },
-          {
-            "date": "2026-11-17",
-            "note": 4.0,
-            "moniteur": "Carine"
-          }
-        ]
-      },
-      "Déplacements immersion": {
-        "nb_evaluations": 6,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
-        "historique": [
-          {
-            "date": "2026-10-06",
-            "note": 2.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-10-27",
-            "note": 3.0,
-            "moniteur": "Nicos"
-          },
-          {
-            "date": "2026-11-03",
-            "note": 2.0,
-            "moniteur": "Benoit L"
-          },
-          {
-            "date": "2026-11-17",
-            "note": 2.0,
-            "moniteur": "Carine"
-          },
-          {
-            "date": "2026-11-24",
-            "note": 3.0,
-            "moniteur": "Carlos"
-          },
-          {
-            "date": "2026-12-01",
-            "note": 3.0,
-            "moniteur": "Nicos"
-          }
-        ]
-      },
-      "Vitesse de remontée": {
-        "nb_evaluations": 4,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.75,
-        "historique": [
-          {
-            "date": "2026-10-06",
-            "note": 2.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-10-27",
-            "note": 3.0,
-            "moniteur": "Nicos"
-          },
-          {
-            "date": "2026-11-24",
-            "note": 3.0,
-            "moniteur": "Carlos"
-          },
-          {
-            "date": "2026-12-01",
-            "note": 3.0,
-            "moniteur": "Nicos"
-          }
-        ]
-      },
-      "Gestion du gilet": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
-        "historique": [
-          {
-            "date": "2026-10-06",
-            "note": 2.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-11-03",
-            "note": 3.0,
-            "moniteur": "Benoit L"
-          }
-        ]
-      },
-      "Dégréage": {
-        "nb_evaluations": 5,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.4,
-        "historique": [
-          {
-            "date": "2026-10-06",
-            "note": 3.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-10-27",
             "note": 3.0,
             "moniteur": "Nicos"
           },
@@ -1851,13 +2023,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Sortie de l'eau": {
-        "nb_evaluations": 3,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.67,
+        "nb_evaluations": 4,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.75,
         "historique": [
           {
             "date": "2026-10-06",
@@ -1873,13 +2050,18 @@
             "date": "2026-11-17",
             "note": 3.0,
             "moniteur": "Carine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "VDM partiel": {
-        "nb_evaluations": 5,
+        "nb_evaluations": 6,
         "derniere_note": 4.0,
-        "moyenne_notes": 2.8,
+        "moyenne_notes": 3.0,
         "historique": [
           {
             "date": "2026-10-06",
@@ -1905,13 +2087,18 @@
             "date": "2026-11-24",
             "note": 4.0,
             "moniteur": "Carlos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "DBN": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.0,
         "historique": [
           {
             "date": "2026-10-06",
@@ -1922,13 +2109,18 @@
             "date": "2026-10-13",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Gréage": {
-        "nb_evaluations": 7,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.71,
+        "nb_evaluations": 8,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.75,
         "historique": [
           {
             "date": "2026-10-13",
@@ -1964,6 +2156,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -1990,9 +2187,9 @@
         ]
       },
       "Gestion de son matériel": {
-        "nb_evaluations": 5,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.6,
+        "nb_evaluations": 6,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.67,
         "historique": [
           {
             "date": "2026-10-27",
@@ -2018,18 +2215,28 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "360°": {
-        "nb_evaluations": 1,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.0,
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.5,
         "historique": [
           {
             "date": "2026-10-27",
             "note": 2.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -2061,7 +2268,7 @@
         ]
       },
       "Soin au materiel": {
-        "nb_evaluations": 1,
+        "nb_evaluations": 2,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -2069,13 +2276,18 @@
             "date": "2026-11-03",
             "note": 4.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Signes": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.67,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-10",
@@ -2091,13 +2303,18 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Carlos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.33,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-11-17",
@@ -2113,13 +2330,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "LRE surpression": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.67,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-17",
@@ -2135,13 +2357,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Remonté expi controlée": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
+        "moyenne_notes": 2.67,
         "historique": [
           {
             "date": "2026-11-17",
@@ -2152,6 +2379,11 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Carlos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -2168,7 +2400,7 @@
         ]
       },
       "Phoque": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -2181,13 +2413,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "LRE expiration": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.5,
+        "moyenne_notes": 3.33,
         "historique": [
           {
             "date": "2026-11-24",
@@ -2198,6 +2435,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -2718,6 +2960,146 @@
         "atelier": "Exam PMT 100m",
         "commentaire": "Aucun commentaire",
         "commentaire_atelier": "Validé"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Palmage (nage)",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "DBN",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Dégréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gestion de son matériel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Signes",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "LRE expiration",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "LRE surpression",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "VDM partiel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Sortie de l'eau",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Phoque",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Saut droit",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Poumon Ballast",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "360°",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Remonté expi controlée",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Vitesse de remontée",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Soin au materiel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
       }
     ]
   },
@@ -2725,7 +3107,7 @@
     "id": "camille",
     "nom": "Camille",
     "caci": true,
-    "nb_seances": 7,
+    "nb_seances": 8,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -2733,33 +3115,40 @@
       "2026-10-27",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit L",
       "Benoit P",
       "Christophe",
       "Nicos",
+      "Virginie",
       "Véronique"
     ],
     "nb_competences_travaillees": 24,
     "competences": {
       "Palmage (nage)": {
-        "nb_evaluations": 1,
-        "derniere_note": 1.0,
-        "moyenne_notes": 1.0,
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.0,
         "historique": [
           {
             "date": "2026-09-29",
             "note": 1.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Signes": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.5,
+        "moyenne_notes": 3.4,
         "historique": [
           {
             "date": "2026-10-06",
@@ -2780,13 +3169,18 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Gréage": {
-        "nb_evaluations": 6,
+        "nb_evaluations": 7,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.67,
+        "moyenne_notes": 3.57,
         "historique": [
           {
             "date": "2026-10-06",
@@ -2817,13 +3211,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Dégréage": {
-        "nb_evaluations": 5,
+        "nb_evaluations": 6,
         "derniere_note": 4.0,
-        "moyenne_notes": 3.6,
+        "moyenne_notes": 3.67,
         "historique": [
           {
             "date": "2026-10-06",
@@ -2849,11 +3248,16 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "DBN": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -2871,13 +3275,18 @@
             "date": "2026-11-24",
             "note": 4.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Gestion de son matériel": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.5,
+        "moyenne_notes": 3.33,
         "historique": [
           {
             "date": "2026-10-06",
@@ -2888,13 +3297,18 @@
             "date": "2026-10-13",
             "note": 3.0,
             "moniteur": "Christophe"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Gestion du gilet": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 3.0,
-        "moyenne_notes": 2.75,
+        "moyenne_notes": 2.8,
         "historique": [
           {
             "date": "2026-10-06",
@@ -2915,12 +3329,17 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Poumon Ballast": {
-        "nb_evaluations": 3,
-        "derniere_note": 4.0,
+        "nb_evaluations": 4,
+        "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
           {
@@ -2937,13 +3356,18 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 2,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.5,
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.67,
         "historique": [
           {
             "date": "2026-10-13",
@@ -2954,13 +3378,18 @@
             "date": "2026-11-24",
             "note": 2.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "VDM partiel": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 4.0,
-        "moyenne_notes": 3.67,
+        "moyenne_notes": 3.75,
         "historique": [
           {
             "date": "2026-10-13",
@@ -2976,6 +3405,11 @@
             "date": "2026-11-24",
             "note": 4.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -3036,7 +3470,7 @@
         ]
       },
       "Sortie de l'eau": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -3054,11 +3488,16 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Vitesse de remontée": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -3076,50 +3515,65 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Phoque": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.5,
-        "historique": [
-          {
-            "date": "2026-11-17",
-            "note": 2.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-12-01",
-            "note": 3.0,
-            "moniteur": "Véronique"
-          }
-        ]
-      },
-      "LRE surpression": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
-        "historique": [
-          {
-            "date": "2026-11-17",
-            "note": 3.0,
-            "moniteur": "Benoit P"
-          },
-          {
-            "date": "2026-12-01",
-            "note": 3.0,
-            "moniteur": "Véronique"
-          }
-        ]
-      },
-      "360°": {
         "nb_evaluations": 3,
         "derniere_note": 3.0,
         "moyenne_notes": 2.67,
         "historique": [
           {
             "date": "2026-11-17",
+            "note": 2.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-12-01",
+            "note": 3.0,
+            "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "LRE surpression": {
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.0,
+        "historique": [
+          {
+            "date": "2026-11-17",
+            "note": 3.0,
+            "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-12-01",
+            "note": 3.0,
+            "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "360°": {
+        "nb_evaluations": 4,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.75,
+        "historique": [
+          {
+            "date": "2026-11-17",
             "note": 3.0,
             "moniteur": "Benoit P"
           },
@@ -3132,11 +3586,16 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -3149,34 +3608,32 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Remonté expi controlée": {
-        "nb_evaluations": 1,
-        "derniere_note": 4.0,
-        "moyenne_notes": 4.0,
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-17",
             "note": 4.0,
             "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "Soin au materiel": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
-        "historique": [
-          {
-            "date": "2026-11-24",
-            "note": 3.0,
-            "moniteur": "Benoit L"
-          }
-        ]
-      },
-      "Saut droit": {
         "nb_evaluations": 2,
         "derniere_note": 4.0,
         "moyenne_notes": 3.5,
@@ -3187,16 +3644,38 @@
             "moniteur": "Benoit L"
           },
           {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Virginie"
+          }
+        ]
+      },
+      "Saut droit": {
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.33,
+        "historique": [
+          {
+            "date": "2026-11-24",
+            "note": 3.0,
+            "moniteur": "Benoit L"
+          },
+          {
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
       "LRE expiration": {
-        "nb_evaluations": 2,
-        "derniere_note": 4.0,
-        "moyenne_notes": 4.0,
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.67,
         "historique": [
           {
             "date": "2026-11-24",
@@ -3207,6 +3686,11 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Virginie"
           }
         ]
       },
@@ -3655,6 +4139,146 @@
         "date": "2026-12-01",
         "moniteur": "Véronique",
         "atelier": "LRE surpression",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "LRE surpression",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Phoque",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "LRE expiration",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Vitesse de remontée",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "DBN",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Soin au materiel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Saut droit",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Palmage (nage)",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Remonté expi controlée",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "VDM partiel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Dégréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Poumon Ballast",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Gestion de son matériel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "360°",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Signes",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Virginie",
+        "atelier": "Sortie de l'eau",
         "commentaire": "Aucun commentaire",
         "commentaire_atelier": "Aucun commentaire"
       }
@@ -4542,13 +5166,14 @@
     "id": "guillaume",
     "nom": "Guillaume",
     "caci": true,
-    "nb_seances": 5,
+    "nb_seances": 6,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
       "2026-10-27",
       "2026-11-03",
-      "2026-11-10"
+      "2026-11-10",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit L",
@@ -4557,7 +5182,7 @@
       "Nicos",
       "Virginie"
     ],
-    "nb_competences_travaillees": 20,
+    "nb_competences_travaillees": 22,
     "competences": {
       "Gréage": {
         "nb_evaluations": 5,
@@ -4658,9 +5283,9 @@
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 3,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 4,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-10-27",
@@ -4676,6 +5301,11 @@
             "date": "2026-11-10",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
@@ -4768,9 +5398,9 @@
         ]
       },
       "360°": {
-        "nb_evaluations": 3,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 4,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-10-27",
@@ -4786,6 +5416,11 @@
             "date": "2026-11-10",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
@@ -4812,7 +5447,7 @@
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -4825,13 +5460,18 @@
             "date": "2026-11-03",
             "note": 4.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Vitesse de remontée": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 2.0,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 2.67,
         "historique": [
           {
             "date": "2026-10-27",
@@ -4842,18 +5482,28 @@
             "date": "2026-11-03",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Remonté expi controlée": {
-        "nb_evaluations": 1,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.0,
         "historique": [
           {
             "date": "2026-11-03",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
@@ -4875,9 +5525,9 @@
         ]
       },
       "Gestion du gilet": {
-        "nb_evaluations": 2,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 3,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.33,
         "historique": [
           {
             "date": "2026-11-03",
@@ -4888,11 +5538,16 @@
             "date": "2026-11-10",
             "note": 3.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "VDM": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -4905,6 +5560,11 @@
             "date": "2026-11-10",
             "note": 4.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
@@ -4921,19 +5581,24 @@
         ]
       },
       "Phoque": {
-        "nb_evaluations": 1,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 2,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-11-03",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 1,
+        "nb_evaluations": 2,
         "derniere_note": 4.0,
         "moyenne_notes": 4.0,
         "historique": [
@@ -4941,6 +5606,35 @@
             "date": "2026-11-10",
             "note": 4.0,
             "moniteur": "Benoit L"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
+          }
+        ]
+      },
+      "LRE expiration": {
+        "nb_evaluations": 1,
+        "derniere_note": 4.0,
+        "moyenne_notes": 4.0,
+        "historique": [
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
+          }
+        ]
+      },
+      "LRE surpression": {
+        "nb_evaluations": 1,
+        "derniere_note": 4.0,
+        "moyenne_notes": 4.0,
+        "historique": [
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Benoit P"
           }
         ]
       }
@@ -5288,6 +5982,83 @@
         "atelier": "Gréage",
         "commentaire": "Bilan très positif de la soirée, élève qui comprend vite et les réalisations des exo de la séance sont tous fait sans appréhension ni stress. On sens le sérieux et l'envie de progresser vite",
         "commentaire_atelier": "Sais nommer et gréer son matériel, RAS et ok pour moi"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "360°",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Vitesse de remontée",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Saut droit",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Remonté expi controlée",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "LRE expiration",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Phoque",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "LRE surpression",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "VDM",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "On a poussé le bouchon : nage de 10m dans masque"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Benoit P",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Ca va être compliqué de trouvé des ateliers motivant pour aller jusqu'à la fin de l'année sans qu'il ne trouve les cours trop redondant.",
+        "commentaire_atelier": "Aucun commentaire"
       }
     ]
   },
@@ -9343,7 +10114,7 @@
     "id": "patricia",
     "nom": "Patricia",
     "caci": true,
-    "nb_seances": 9,
+    "nb_seances": 10,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -9353,11 +10124,13 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit L",
       "Benoit P",
+      "Carine",
       "Carlos",
       "Catherine",
       "Christophe",
@@ -9367,9 +10140,9 @@
     "nb_competences_travaillees": 23,
     "competences": {
       "Gréage": {
-        "nb_evaluations": 7,
+        "nb_evaluations": 8,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.14,
+        "moyenne_notes": 3.12,
         "historique": [
           {
             "date": "2026-09-29",
@@ -9405,6 +10178,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carine"
           }
         ]
       },
@@ -9431,9 +10209,9 @@
         ]
       },
       "Dégréage": {
-        "nb_evaluations": 6,
+        "nb_evaluations": 7,
         "derniere_note": 4.0,
-        "moyenne_notes": 3.0,
+        "moyenne_notes": 3.14,
         "historique": [
           {
             "date": "2026-10-06",
@@ -9464,13 +10242,18 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "Poumon Ballast": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 2.0,
-        "moyenne_notes": 2.25,
+        "moyenne_notes": 2.2,
         "historique": [
           {
             "date": "2026-10-06",
@@ -9491,13 +10274,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 2.0,
-        "moyenne_notes": 1.75,
+        "moyenne_notes": 1.8,
         "historique": [
           {
             "date": "2026-10-06",
@@ -9518,13 +10306,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "DBN": {
-        "nb_evaluations": 6,
-        "derniere_note": 4.0,
-        "moyenne_notes": 2.67,
+        "nb_evaluations": 7,
+        "derniere_note": 2.0,
+        "moyenne_notes": 2.57,
         "historique": [
           {
             "date": "2026-10-06",
@@ -9555,13 +10348,18 @@
             "date": "2026-12-01",
             "note": 4.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "VDM partiel": {
-        "nb_evaluations": 7,
-        "derniere_note": 2.0,
-        "moyenne_notes": 1.57,
+        "nb_evaluations": 8,
+        "derniere_note": 1.0,
+        "moyenne_notes": 1.5,
         "historique": [
           {
             "date": "2026-10-13",
@@ -9597,13 +10395,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 1.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "Gestion du gilet": {
-        "nb_evaluations": 3,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.33,
+        "nb_evaluations": 4,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.5,
         "historique": [
           {
             "date": "2026-10-27",
@@ -9619,13 +10422,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carine"
           }
         ]
       },
       "Gestion de son matériel": {
-        "nb_evaluations": 4,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.25,
+        "nb_evaluations": 5,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.4,
         "historique": [
           {
             "date": "2026-10-27",
@@ -9646,6 +10454,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Carine"
           }
         ]
       },
@@ -9689,9 +10502,9 @@
         ]
       },
       "Sortie de l'eau": {
-        "nb_evaluations": 3,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.33,
+        "nb_evaluations": 4,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-10-27",
@@ -9707,6 +10520,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Carine"
           }
         ]
       },
@@ -9745,9 +10563,9 @@
         ]
       },
       "LRE surpression": {
-        "nb_evaluations": 3,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.33,
+        "nb_evaluations": 4,
+        "derniere_note": 2.0,
+        "moyenne_notes": 3.0,
         "historique": [
           {
             "date": "2026-11-10",
@@ -9763,6 +10581,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carine"
           }
         ]
       },
@@ -9823,8 +10646,8 @@
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 3,
-        "derniere_note": 2.0,
+        "nb_evaluations": 4,
+        "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
           {
@@ -9841,6 +10664,11 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carine"
           }
         ]
       },
@@ -10426,6 +11254,83 @@
         "date": "2026-12-01",
         "moniteur": "Virginie",
         "atelier": "Dégréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "VDM partiel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Poumon Ballast",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "DBN",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Sortie de l'eau",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Gestion de son matériel",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Gréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Saut droit",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "Dégréage",
+        "commentaire": "Aucun commentaire",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carine",
+        "atelier": "LRE surpression",
         "commentaire": "Aucun commentaire",
         "commentaire_atelier": "Aucun commentaire"
       }
