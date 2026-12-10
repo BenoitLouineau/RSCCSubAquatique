@@ -6868,5 +6868,735 @@
     "moniteur": "Catherine",
     "presence": "Présent",
     "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Déplacements immersion",
+    "competence": "Déplacements immersion",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "VDM partiel",
+    "competence": "VDM partiel",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Non acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Gestion du gilet",
+    "competence": "Gestion du gilet",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Poumon Ballast",
+    "competence": "Poumon Ballast",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "DBN",
+    "competence": "DBN",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Sortie de l'eau",
+    "competence": "Sortie de l'eau",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Gestion de son matériel",
+    "competence": "Gestion de son matériel",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Gréage",
+    "competence": "Gréage",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "Dégréage",
+    "competence": "Dégréage",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Patricia",
+    "genre": "",
+    "categorie": "LRE surpression",
+    "competence": "LRE surpression",
+    "date": "2026-12-08",
+    "moniteur": "Carine",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Remonté expi controlée",
+    "competence": "Remonté expi controlée",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "VDM",
+    "competence": "VDM",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "360°",
+    "competence": "360°",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Vitesse de remontée",
+    "competence": "Vitesse de remontée",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "LRE expiration",
+    "competence": "LRE expiration",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Phoque",
+    "competence": "Phoque",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Mise en sécu surface",
+    "competence": "Mise en sécu surface",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "LRE surpression",
+    "competence": "LRE surpression",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Gestion du gilet",
+    "competence": "Gestion du gilet",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "En cours d'acquisition"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Déplacements immersion",
+    "competence": "Déplacements immersion",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Abderrahmane",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "360°",
+    "competence": "360°",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Déplacements immersion",
+    "competence": "Déplacements immersion",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Vitesse de remontée",
+    "competence": "Vitesse de remontée",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Gestion du gilet",
+    "competence": "Gestion du gilet",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Remonté expi controlée",
+    "competence": "Remonté expi controlée",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "LRE expiration",
+    "competence": "LRE expiration",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Phoque",
+    "competence": "Phoque",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "LRE surpression",
+    "competence": "LRE surpression",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "VDM",
+    "competence": "VDM",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Guillaume",
+    "genre": "",
+    "categorie": "Mise en sécu surface",
+    "competence": "Mise en sécu surface",
+    "date": "2026-12-08",
+    "moniteur": "Benoit P",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Palmage (nage)",
+    "competence": "Palmage (nage)",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "DBN",
+    "competence": "DBN",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Déplacements immersion",
+    "competence": "Déplacements immersion",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Dégréage",
+    "competence": "Dégréage",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Gestion de son matériel",
+    "competence": "Gestion de son matériel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Signes",
+    "competence": "Signes",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "LRE expiration",
+    "competence": "LRE expiration",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "LRE surpression",
+    "competence": "LRE surpression",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Gréage",
+    "competence": "Gréage",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "VDM partiel",
+    "competence": "VDM partiel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Sortie de l'eau",
+    "competence": "Sortie de l'eau",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Phoque",
+    "competence": "Phoque",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Poumon Ballast",
+    "competence": "Poumon Ballast",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "360°",
+    "competence": "360°",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Remonté expi controlée",
+    "competence": "Remonté expi controlée",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Vitesse de remontée",
+    "competence": "Vitesse de remontée",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Mise en sécu surface",
+    "competence": "Mise en sécu surface",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Soin au materiel",
+    "competence": "Soin au materiel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Aubrée",
+    "genre": "",
+    "categorie": "Gestion du gilet",
+    "competence": "Gestion du gilet",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "LRE surpression",
+    "competence": "LRE surpression",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Phoque",
+    "competence": "Phoque",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "LRE expiration",
+    "competence": "LRE expiration",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Vitesse de remontée",
+    "competence": "Vitesse de remontée",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Mise en sécu surface",
+    "competence": "Mise en sécu surface",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Gestion du gilet",
+    "competence": "Gestion du gilet",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "DBN",
+    "competence": "DBN",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Soin au materiel",
+    "competence": "Soin au materiel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Saut droit",
+    "competence": "Saut droit",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Palmage (nage)",
+    "competence": "Palmage (nage)",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Remonté expi controlée",
+    "competence": "Remonté expi controlée",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "VDM partiel",
+    "competence": "VDM partiel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Gréage",
+    "competence": "Gréage",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Dégréage",
+    "competence": "Dégréage",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Poumon Ballast",
+    "competence": "Poumon Ballast",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Déplacements immersion",
+    "competence": "Déplacements immersion",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Gestion de son matériel",
+    "competence": "Gestion de son matériel",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "360°",
+    "competence": "360°",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Signes",
+    "competence": "Signes",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
+  },
+  {
+    "eleve": "Camille",
+    "genre": "",
+    "categorie": "Sortie de l'eau",
+    "competence": "Sortie de l'eau",
+    "date": "2026-12-08",
+    "moniteur": "Virginie",
+    "presence": "Présent",
+    "statut": "Acquis"
   }
 ]
