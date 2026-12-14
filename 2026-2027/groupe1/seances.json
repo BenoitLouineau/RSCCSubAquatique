@@ -6333,6 +6333,178 @@
     ]
   },
   {
+    "id": "2026-12-08_carlos",
+    "date_seance": "2026-12-08",
+    "moniteur": "Carlos",
+    "nb_eleves": 1,
+    "eleves": [
+      "Catherine"
+    ],
+    "ateliers_traites": [
+      "Déplacements immersion",
+      "Gestion du gilet",
+      "LRE expiration",
+      "LRE surpression",
+      "Mise en sécu surface",
+      "Saut droit",
+      "Signes",
+      "VDM",
+      "VDM partiel"
+    ],
+    "nb_comptes_rendus": 9,
+    "comptes_rendus": [
+      {
+        "eleve": "Catherine",
+        "atelier": "VDM partiel",
+        "note": 3.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Saut droit",
+        "note": 3.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "VDM",
+        "note": 3.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Mise en sécu surface",
+        "note": 2.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "LRE surpression",
+        "note": 3.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Signes",
+        "note": 2.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Gestion du gilet",
+        "note": 2.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "LRE expiration",
+        "note": 3.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Catherine",
+        "atelier": "Déplacements immersion",
+        "note": 2.0,
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-08_christophe",
+    "date_seance": "2026-12-08",
+    "moniteur": "Christophe",
+    "nb_eleves": 1,
+    "eleves": [
+      "Nabiyu"
+    ],
+    "ateliers_traites": [
+      "Dégréage",
+      "Déplacements immersion",
+      "Gestion du gilet",
+      "Gréage",
+      "LRE surpression",
+      "Mise en sécu surface",
+      "Poumon Ballast",
+      "Saut droit",
+      "Signes"
+    ],
+    "nb_comptes_rendus": 9,
+    "comptes_rendus": [
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Gestion du gilet",
+        "note": 2.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Dégréage",
+        "note": 4.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Déplacements immersion",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Gréage",
+        "note": 4.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Saut droit",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "LRE surpression",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Poumon Ballast",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Signes",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "eleve": "Nabiyu",
+        "atelier": "Mise en sécu surface",
+        "note": 3.0,
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      }
+    ]
+  },
+  {
     "id": "2026-12-08_virginie",
     "date_seance": "2026-12-08",
     "moniteur": "Virginie",
