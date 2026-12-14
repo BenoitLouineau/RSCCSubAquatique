@@ -1,11 +1,11 @@
 {
-  "date_generation": "2026-12-13T18:50:16",
+  "date_generation": "2026-12-14T13:58:55",
   "nb_eleves": 12,
   "nb_moniteurs": 10,
   "nb_seances": 10,
   "nb_soirees": 10,
-  "nb_encadrements": 54,
-  "nb_comptes_rendus": 760,
+  "nb_encadrements": 56,
+  "nb_comptes_rendus": 778,
   "nb_competences_referencees": 44,
   "nb_competences_frioul": 19,
   "groupes": [
@@ -103,8 +103,8 @@
   "acquisition_par_atelier": [
     {
       "atelier": "Gréage",
-      "nb_evaluations": 70,
-      "moyenne": 3.09,
+      "nb_evaluations": 71,
+      "moyenne": 3.1,
       "note_min": 1.0,
       "note_max": 4.0,
       "notable": true,
@@ -112,8 +112,8 @@
     },
     {
       "atelier": "Dégréage",
-      "nb_evaluations": 62,
-      "moyenne": 3.34,
+      "nb_evaluations": 63,
+      "moyenne": 3.35,
       "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
@@ -121,7 +121,7 @@
     },
     {
       "atelier": "VDM partiel",
-      "nb_evaluations": 48,
+      "nb_evaluations": 49,
       "moyenne": 2.94,
       "note_min": 1.0,
       "note_max": 4.0,
@@ -130,7 +130,7 @@
     },
     {
       "atelier": "Déplacements immersion",
-      "nb_evaluations": 45,
+      "nb_evaluations": 47,
       "moyenne": 2.53,
       "note_min": 1.0,
       "note_max": 4.0,
@@ -157,7 +157,7 @@
     },
     {
       "atelier": "VDM",
-      "nb_evaluations": 38,
+      "nb_evaluations": 39,
       "moyenne": 3.26,
       "note_min": 1.0,
       "note_max": 4.0,
@@ -166,12 +166,21 @@
     },
     {
       "atelier": "Poumon Ballast",
-      "nb_evaluations": 36,
+      "nb_evaluations": 37,
       "moyenne": 2.86,
       "note_min": 1.0,
       "note_max": 4.0,
       "notable": true,
       "compte_dans_moyenne": false
+    },
+    {
+      "atelier": "Mise en sécu surface",
+      "nb_evaluations": 33,
+      "moyenne": 3.06,
+      "note_min": 2.0,
+      "note_max": 4.0,
+      "notable": true,
+      "compte_dans_moyenne": true
     },
     {
       "atelier": "Sortie de l'eau",
@@ -192,19 +201,28 @@
       "compte_dans_moyenne": true
     },
     {
-      "atelier": "Mise en sécu surface",
+      "atelier": "Gestion du gilet",
+      "nb_evaluations": 32,
+      "moyenne": 2.5,
+      "note_min": 1.0,
+      "note_max": 4.0,
+      "notable": true,
+      "compte_dans_moyenne": true
+    },
+    {
+      "atelier": "Saut droit",
       "nb_evaluations": 31,
-      "moyenne": 3.1,
+      "moyenne": 3.26,
       "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
       "compte_dans_moyenne": true
     },
     {
-      "atelier": "Gestion du gilet",
-      "nb_evaluations": 30,
-      "moyenne": 2.53,
-      "note_min": 1.0,
+      "atelier": "Signes",
+      "nb_evaluations": 31,
+      "moyenne": 2.9,
+      "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
       "compte_dans_moyenne": true
@@ -228,28 +246,19 @@
       "compte_dans_moyenne": true
     },
     {
-      "atelier": "Saut droit",
-      "nb_evaluations": 29,
-      "moyenne": 3.28,
-      "note_min": 2.0,
-      "note_max": 4.0,
-      "notable": true,
-      "compte_dans_moyenne": true
-    },
-    {
-      "atelier": "Signes",
-      "nb_evaluations": 29,
-      "moyenne": 2.93,
-      "note_min": 2.0,
-      "note_max": 4.0,
-      "notable": true,
-      "compte_dans_moyenne": true
-    },
-    {
       "atelier": "LRE surpression",
-      "nb_evaluations": 25,
-      "moyenne": 3.08,
+      "nb_evaluations": 27,
+      "moyenne": 3.07,
       "note_min": 1.0,
+      "note_max": 4.0,
+      "notable": true,
+      "compte_dans_moyenne": true
+    },
+    {
+      "atelier": "LRE expiration",
+      "nb_evaluations": 23,
+      "moyenne": 3.3,
+      "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
       "compte_dans_moyenne": true
@@ -259,15 +268,6 @@
       "nb_evaluations": 23,
       "moyenne": 2.91,
       "note_min": 1.0,
-      "note_max": 4.0,
-      "notable": true,
-      "compte_dans_moyenne": true
-    },
-    {
-      "atelier": "LRE expiration",
-      "nb_evaluations": 22,
-      "moyenne": 3.32,
-      "note_min": 2.0,
       "note_max": 4.0,
       "notable": true,
       "compte_dans_moyenne": true
@@ -333,7 +333,7 @@
     {
       "eleve": "Catherine",
       "nb_ateliers_evalues": 22,
-      "moyenne_generale": 2.24
+      "moyenne_generale": 2.62
     },
     {
       "eleve": "Guillaume",
@@ -362,8 +362,8 @@
     },
     {
       "eleve": "Nabiyu",
-      "nb_ateliers_evalues": 21,
-      "moyenne_generale": 3.2
+      "nb_ateliers_evalues": 22,
+      "moyenne_generale": 3.19
     },
     {
       "eleve": "Patricia",
@@ -417,15 +417,15 @@
         "moniteur": "Carlos",
         "nb": 2,
         "nb_dp": 0,
-        "nb_seances_avec_cr": 5,
-        "taux_retour_cr": 71
+        "nb_seances_avec_cr": 6,
+        "taux_retour_cr": 75
       },
       {
         "moniteur": "Christophe",
         "nb": 1,
         "nb_dp": 0,
-        "nb_seances_avec_cr": 5,
-        "taux_retour_cr": 83
+        "nb_seances_avec_cr": 6,
+        "taux_retour_cr": 86
       },
       {
         "moniteur": "Hervé",
