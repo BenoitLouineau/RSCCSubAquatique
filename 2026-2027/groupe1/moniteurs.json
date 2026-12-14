@@ -85,25 +85,27 @@
   {
     "id": "carlos",
     "nom": "Carlos",
-    "nb_seances_animees": 5,
+    "nb_seances_animees": 6,
     "dates_seances": [
       "2026-10-06",
       "2026-10-13",
       "2026-10-27",
       "2026-11-17",
-      "2026-11-24"
+      "2026-11-24",
+      "2026-12-08"
     ],
-    "nb_eleves_suivis": 6,
+    "nb_eleves_suivis": 7,
     "eleves_suivis": [
       "Abderrahmane",
       "Amir",
       "Aubrée",
+      "Catherine",
       "Mohamed",
       "Nabiyu",
       "Patricia"
     ],
-    "nb_comptes_rendus": 43,
-    "nb_evaluations_notees": 43
+    "nb_comptes_rendus": 52,
+    "nb_evaluations_notees": 52
   },
   {
     "id": "catherine",
@@ -126,13 +128,14 @@
   {
     "id": "christophe",
     "nom": "Christophe",
-    "nb_seances_animees": 5,
+    "nb_seances_animees": 6,
     "dates_seances": [
       "2026-10-06",
       "2026-10-13",
       "2026-11-03",
       "2026-11-10",
-      "2026-11-17"
+      "2026-11-17",
+      "2026-12-08"
     ],
     "nb_eleves_suivis": 9,
     "eleves_suivis": [
@@ -146,8 +149,8 @@
       "Nabiyu",
       "Patricia"
     ],
-    "nb_comptes_rendus": 61,
-    "nb_evaluations_notees": 53
+    "nb_comptes_rendus": 70,
+    "nb_evaluations_notees": 62
   },
   {
     "id": "herve",
