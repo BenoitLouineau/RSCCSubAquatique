@@ -4288,7 +4288,7 @@
     "id": "catherine",
     "nom": "Catherine",
     "caci": true,
-    "nb_seances": 7,
+    "nb_seances": 8,
     "dates_seances": [
       "2026-10-06",
       "2026-10-13",
@@ -4296,10 +4296,12 @@
       "2026-11-10",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit P",
+      "Carlos",
       "Catherine",
       "Christophe",
       "Nicos",
@@ -4400,9 +4402,9 @@
         ]
       },
       "Gestion du gilet": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 2.0,
-        "moyenne_notes": 1.75,
+        "moyenne_notes": 1.8,
         "historique": [
           {
             "date": "2026-10-06",
@@ -4423,13 +4425,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carlos"
           }
         ]
       },
       "Signes": {
-        "nb_evaluations": 4,
+        "nb_evaluations": 5,
         "derniere_note": 2.0,
-        "moyenne_notes": 2.5,
+        "moyenne_notes": 2.4,
         "historique": [
           {
             "date": "2026-10-06",
@@ -4450,6 +4457,11 @@
             "date": "2026-11-24",
             "note": 2.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carlos"
           }
         ]
       },
@@ -4486,9 +4498,9 @@
         ]
       },
       "VDM partiel": {
-        "nb_evaluations": 4,
-        "derniere_note": 1.0,
-        "moyenne_notes": 2.5,
+        "nb_evaluations": 5,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.6,
         "historique": [
           {
             "date": "2026-10-13",
@@ -4509,13 +4521,18 @@
             "date": "2026-12-01",
             "note": 1.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carlos"
           }
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 3,
-        "derniere_note": 1.0,
-        "moyenne_notes": 1.33,
+        "nb_evaluations": 4,
+        "derniere_note": 2.0,
+        "moyenne_notes": 1.5,
         "historique": [
           {
             "date": "2026-11-03",
@@ -4531,6 +4548,11 @@
             "date": "2026-12-01",
             "note": 1.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carlos"
           }
         ]
       },
@@ -4562,7 +4584,7 @@
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 2.0,
         "moyenne_notes": 2.0,
         "historique": [
@@ -4575,6 +4597,11 @@
             "date": "2026-11-17",
             "note": 2.0,
             "moniteur": "Virginie"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Carlos"
           }
         ]
       },
@@ -4666,9 +4693,9 @@
         ]
       },
       "LRE surpression": {
-        "nb_evaluations": 2,
-        "derniere_note": 2.0,
-        "moyenne_notes": 1.5,
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.0,
         "historique": [
           {
             "date": "2026-11-24",
@@ -4679,6 +4706,11 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carlos"
           }
         ]
       },
@@ -4695,9 +4727,9 @@
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 2,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.5,
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.67,
         "historique": [
           {
             "date": "2026-11-24",
@@ -4708,13 +4740,18 @@
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carlos"
           }
         ]
       },
       "VDM": {
-        "nb_evaluations": 2,
-        "derniere_note": 1.0,
-        "moyenne_notes": 2.0,
+        "nb_evaluations": 3,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.33,
         "historique": [
           {
             "date": "2026-11-24",
@@ -4725,6 +4762,11 @@
             "date": "2026-12-01",
             "note": 1.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carlos"
           }
         ]
       },
@@ -4741,14 +4783,19 @@
         ]
       },
       "LRE expiration": {
-        "nb_evaluations": 1,
-        "derniere_note": 2.0,
-        "moyenne_notes": 2.0,
+        "nb_evaluations": 2,
+        "derniere_note": 3.0,
+        "moyenne_notes": 2.5,
         "historique": [
           {
             "date": "2026-12-01",
             "note": 2.0,
             "moniteur": "Catherine"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Carlos"
           }
         ]
       }
@@ -5159,6 +5206,69 @@
         "atelier": "Remonté expi controlée",
         "commentaire": "Beaucoup d’anxiété chez Catherine\nEt du coup ce sera plus difficile pour elle et plus lent en terme de progression",
         "commentaire_atelier": "Pour la REEB je pense avoir fait pas mal de fois l’exercice cela paraît ok"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "VDM partiel",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "Saut droit",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "VDM",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "LRE surpression",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "Signes",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "LRE expiration",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Carlos",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Catherine se laisse emporter par le poids du bloc, elle tient son inflateur tout le temps, elle confond encore la fonction des boutons, revoir les signes, pour le VDM c'est pas encore maîtriser mais après plusieurs essais  elle réussi et elle ne panique pas ce qui plutôt très bien. Pour le LRE c'est bien, mais continuer à  travailler. Reste une belle séance.",
+        "commentaire_atelier": "Aucun commentaire"
       }
     ]
   },
@@ -9170,7 +9280,7 @@
     "id": "nabiyu",
     "nom": "Nabiyu",
     "caci": true,
-    "nb_seances": 8,
+    "nb_seances": 9,
     "dates_seances": [
       "2026-09-29",
       "2026-10-06",
@@ -9179,7 +9289,8 @@
       "2026-11-03",
       "2026-11-17",
       "2026-11-24",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-08"
     ],
     "moniteurs": [
       "Benoit P",
@@ -9189,12 +9300,12 @@
       "Nicos",
       "Véronique"
     ],
-    "nb_competences_travaillees": 21,
+    "nb_competences_travaillees": 22,
     "competences": {
       "Gréage": {
-        "nb_evaluations": 7,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.0,
+        "nb_evaluations": 8,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.12,
         "historique": [
           {
             "date": "2026-09-29",
@@ -9230,13 +9341,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Christophe"
           }
         ]
       },
       "Dégréage": {
-        "nb_evaluations": 7,
-        "derniere_note": 3.0,
-        "moyenne_notes": 3.14,
+        "nb_evaluations": 8,
+        "derniere_note": 4.0,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-10-06",
@@ -9272,6 +9388,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 4.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9325,7 +9446,7 @@
         ]
       },
       "Mise en sécu surface": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -9343,6 +9464,11 @@
             "date": "2026-11-24",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9435,9 +9561,9 @@
         ]
       },
       "Poumon Ballast": {
-        "nb_evaluations": 3,
-        "derniere_note": 4.0,
-        "moyenne_notes": 3.67,
+        "nb_evaluations": 4,
+        "derniere_note": 3.0,
+        "moyenne_notes": 3.5,
         "historique": [
           {
             "date": "2026-10-27",
@@ -9453,6 +9579,11 @@
             "date": "2026-11-17",
             "note": 4.0,
             "moniteur": "Véronique"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9479,9 +9610,9 @@
         ]
       },
       "Déplacements immersion": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.33,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-11-03",
@@ -9497,6 +9628,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9523,7 +9659,7 @@
         ]
       },
       "Signes": {
-        "nb_evaluations": 1,
+        "nb_evaluations": 2,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -9531,6 +9667,11 @@
             "date": "2026-11-03",
             "note": 3.0,
             "moniteur": "Benoit P"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9557,9 +9698,9 @@
         ]
       },
       "Saut droit": {
-        "nb_evaluations": 3,
+        "nb_evaluations": 4,
         "derniere_note": 3.0,
-        "moyenne_notes": 3.33,
+        "moyenne_notes": 3.25,
         "historique": [
           {
             "date": "2026-11-17",
@@ -9575,6 +9716,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9630,7 +9776,7 @@
         ]
       },
       "LRE surpression": {
-        "nb_evaluations": 2,
+        "nb_evaluations": 3,
         "derniere_note": 3.0,
         "moyenne_notes": 3.0,
         "historique": [
@@ -9643,6 +9789,11 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          },
+          {
+            "date": "2026-12-08",
+            "note": 3.0,
+            "moniteur": "Christophe"
           }
         ]
       },
@@ -9655,6 +9806,18 @@
             "date": "2026-12-01",
             "note": 3.0,
             "moniteur": "Nicos"
+          }
+        ]
+      },
+      "Gestion du gilet": {
+        "nb_evaluations": 1,
+        "derniere_note": 2.0,
+        "moyenne_notes": 2.0,
+        "historique": [
+          {
+            "date": "2026-12-08",
+            "note": 2.0,
+            "moniteur": "Christophe"
           }
         ]
       }
@@ -10107,6 +10270,69 @@
         "atelier": "Exam PMT 100m",
         "commentaire": "Aucun commentaire",
         "commentaire_atelier": "Validé"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Gestion du gilet",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Dégréage",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Déplacements immersion",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Gréage",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Saut droit",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "LRE surpression",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Poumon Ballast",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Signes",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
+      },
+      {
+        "date": "2026-12-08",
+        "moniteur": "Christophe",
+        "atelier": "Mise en sécu surface",
+        "commentaire": "Il est à l aise et veux progresser rapidement. \nAttention à bien valider chaque étape car je perçois un manque de rigueur pour aller plus vite.",
+        "commentaire_atelier": "Aucun commentaire"
       }
     ]
   },
